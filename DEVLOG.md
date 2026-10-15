@@ -4936,3 +4936,17 @@ Building a workshop deck surfaced repeated misses that fed back into `karthik-po
 - I've taken pies out of the deck clutter list and pushed the change to `origin/main`. The line in `docs/skills/karthik-powerpoint-style.md` now reads: "No decorative stock graphics, gradients, shadows, gauges, 3D chart...
 
 <!-- claude-session:c2af379f-1141-439d-b43a-ac673e98b740:end -->
+
+<!-- claude-session:319f1396-91e5-4c64-903b-cc275084be57:start -->
+## 2026-10-15 14:29 IST | Claude session `319f1396-91e`
+
+### User prompts
+> i need to fix the dataviz eval skill. right now it reflects preferences of LLMs much more than mine. look through all my code in the work folder here to understand my preferences. and modify this based on that. especi...
+> noo i don't like this. seems like we've made thigns wors
+> maybe you should ask me questions. right now eval judges on some very esoteric things which i din't really care about.
+
+### Work done
+- Yes, the chart-picking skill (dataviz-selector) needed three changes to match your quiz answers. I've made them and pushed as `60eebe4`. The Claude and Codex copies are reinstalled, and the repo's validation and `git...
+- The one-item-among-many rule is now a trade-off between crowding and too many panels, in all three skills. It's pushed as `0c289b5`, the local Claude and Codex copies are reinstalled, and validation passes. The wordin...
+
+<!-- claude-session:319f1396-91e5-4c64-903b-cc275084be57:end -->
