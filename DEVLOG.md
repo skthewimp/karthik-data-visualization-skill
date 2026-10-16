@@ -4950,3 +4950,4 @@ Building a workshop deck surfaced repeated misses that fed back into `karthik-po
 - The one-item-among-many rule is now a trade-off between crowding and too many panels, in all three skills. It's pushed as `0c289b5`, the local Claude and Codex copies are reinstalled, and validation passes. The wordin...
 
 <!-- claude-session:319f1396-91e5-4c64-903b-cc275084be57:end -->
+
