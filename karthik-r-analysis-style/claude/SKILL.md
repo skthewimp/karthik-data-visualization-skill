@@ -93,7 +93,8 @@ require(lubridate)   # if dates matter
 require(tidytable)   # if grouped summaries get compact
 ```
 
-- The notebook is for running chunk by chunk while exploring, never for knitting. Add nothing that only serves a knitted output (figure sizing/captions, `knitr::opts_chunk$set`, cross-references, run-all/knit-ready structure, YAML author/date, global config, package abstraction) unless local precedent does it or the user asked. Assume every chunk runs one at a time in the console.
+- The notebook is for running chunk by chunk while exploring, never for knitting. Add nothing that only serves a knitted output (figure captions, `knitr::opts_chunk$set`, cross-references, run-all/knit-ready structure, YAML author/date, global config, package abstraction) unless local precedent does it or the user asked. Assume every chunk runs one at a time in the console.
+- Fix the figure size per chart chunk: set `fig.width`/`fig.height` in the chunk header for each chart type, then size title/subtitle wrapping, label text and strip text to fit that canvas, so headings are neither cropped nor wrapped onto more lines than needed. Per chunk, never a global `opts_chunk$set`.
 - Use absolute paths or `setwd()` when chunk-by-chunk execution needs it.
 - Keep chunks short - one chunk = one thought/probe. Print raw objects early (`head()`, `count()`, `summary()`).
 - Each displayed output gets its own chunk. Put separate tables, plots, printed objects, and diagnostic summaries in separate chunks, even when they answer the same question. A chunk may include the preparation needed for its one output; preparation-only chunks are fine. Split multiple outputs rather than hiding or suppressing them.

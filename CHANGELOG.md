@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### Notebooks fix figure size per chunk
+
+- `karthik-r-analysis-style`: chart chunks set `fig.width`/`fig.height` in the chunk header, and title,
+  subtitle and label wrapping is tuned to that size. Still no global `opts_chunk$set` or captions.
+
 ### One item among many: crowding versus too many panels
 
 - `karthik-data-visualization`, `dataviz-selector`, `dataviz-eval`: a shared panel with the

@@ -34,7 +34,7 @@ Why does this analysis read like a generated report?
 
 **Right assignment in long chains.** New long pipes end in `->` so they can be run partially, line by line, while exploring. Old notebooks' assignment style is left untouched.
 
-**For running, never knitting.** The notebook assumes every chunk is executed one at a time in the console. Nothing that only serves a knitted output - `knitr::opts_chunk$set`, figure sizing/captions, cross-references, knit-ready structure - is added.
+**For running, never knitting.** The notebook assumes every chunk is executed one at a time in the console. Nothing that only serves a knitted output - `knitr::opts_chunk$set`, figure captions, cross-references, knit-ready structure - is added. The exception is figure size: each chart chunk sets its own `fig.width`/`fig.height`, and titles, subtitles and labels are tuned to that canvas.
 
 ## References
 
