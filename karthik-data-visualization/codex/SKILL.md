@@ -84,6 +84,7 @@ When writing or changing chart code:
 - When a series moves from observed to projected, change the line style, not the series identity. Connect the last observed point to the first projected one, and leave genuine missing observations as breaks.
 - Save public chart outputs with stable, descriptive filenames when the project expects exported artifacts.
 - Prefer small multiples to crowded multi-series panels when comparison across groups is the task.
+- Never put bars in side-by-side columns: no horizontal column facets of bars, and no second column of bars shifted to start at an offset. They are extremely hard to read, worst when some bars are very short. Keep every bar on one common zero: pair the bars within each row for two groups; for two measures, draw the main one and put the other as a number in the row label; otherwise stack the panels in a single column or split the chart. The preference for small multiples does not override this.
 - Consider sparklines or compact tables when many series need shape plus current value.
 - Consider range frames, rug marks, or labeled data points when axes or ticks can carry more information.
 - Include enough source, scale, timeframe, and transformation notes for a stranger to evaluate the evidence. Metric definitions and the source go in a small footnote at the bottom of the chart.

@@ -152,7 +152,7 @@ some_pipeline(...) %>%
 
 ## Plot defaults
 
-Plot early to decide whether the question is worth pursuing; good enough beats polished. Common patterns: `geom_point() + geom_line()` for time/ordered comparisons; `geom_col()` for counts; `geom_histogram()`/`geom_density()`/`geom_violin()` for distributions; `geom_smooth(se = F)` for broad shape; `facet_wrap(..., scales = 'free')` for entity comparisons; `geom_text()` when exact labels matter; `geom_sf()` when geography is the unit; `theme_bw()`/`theme_minimal()` with light cleanup.
+Plot early to decide whether the question is worth pursuing; good enough beats polished. Common patterns: `geom_point() + geom_line()` for time/ordered comparisons; `geom_col()` for counts; `geom_histogram()`/`geom_density()`/`geom_violin()` for distributions; `geom_smooth(se = F)` for broad shape; `facet_wrap(..., scales = 'free')` for entity comparisons (bar panels only with `ncol = 1`, never in side-by-side columns); `geom_text()` when exact labels matter; `geom_sf()` when geography is the unit; `theme_bw()`/`theme_minimal()` with light cleanup.
 
 Don't turn first-pass plots into publication charts unless asked, but make them interpretable enough to guide the next cut. When a plot becomes a deliverable rather than a probe, hand chart-form choice to `dataviz-selector` and visual execution to `karthik-data-visualization`; don't extend these rough defaults into a second publication style.
 

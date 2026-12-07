@@ -1,5 +1,11 @@
 # Devlog
 
+## 2026-12-07 - No bars in side-by-side columns
+
+- "EXTREMELY hard to read... where you facet bars in different columns, especially when some of the
+  bars are really really short. Don't ever use them again." Then: "across all repos".
+- Written as a ban rather than a trade-off, because that is how it was asked for.
+
 ## 2026-12-07 - exploratory-notebook
 
 - "right now most LLMs, when you ask them to explore data, do a lot of very low value stuff 'so

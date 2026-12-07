@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+### No bars in side-by-side columns
+
+- `karthik-data-visualization`, `dataviz-selector`, `dataviz-eval`, `karthik-r-analysis-style`: bars
+  are never faceted into columns or given a second, offset column. All bars share one zero.
+
 ### New skill: exploratory-notebook
 
 - "Explore this data" now means ask, run one probe, look at the output, and let it raise the next
