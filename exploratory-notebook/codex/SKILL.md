@@ -70,15 +70,25 @@ Questions branch. One output may raise three; pursue the most interesting, all t
 - **Go deeper** while each answer changes what you think or raises a sharper question.
 - **Back out** when the answer is settled, dull, or beyond the data. Say "dead end", go back to the last open branch, and take that.
 - **Jump** when something unrelated occurs to you. A new branch off the root is fine.
-- **Stop** when no open branch would change your understanding, or the remaining ones need data you don't have.
+- **Come back to the top** when a thread runs out, as below. Running out of one thread is not the end.
+- **Stop** when you've come back to the top and nothing there is worth another thread.
 
-Expect it to be lopsided: one thread nine probes deep, two abandoned after one. Equal treatment of every variable means nothing was being followed.
+Expect it to be lopsided: one thread nine probes deep, another four, two abandoned after one. Equal treatment of every variable means nothing was being followed.
 
 Looking at many cuts throws up flukes. Before leaning on a surprise, check that it has enough observations and shows up in another period, group or measure.
 
+### Coming back to the top
+
+A good thread makes you forget the rest of the data. When one runs out, look up and ask two things:
+
+- **What did I leave open?** Every aside and "not followed" is a question you've already found interesting. Run it, unless the data can't answer it.
+- **What haven't I touched?** Look at the columns, people, places and periods no probe has used. What would someone who knows the subject want from them, and could any of them overturn or explain what I've found? Ask that as a proper question, with a guess, and follow it if the answer surprises. An untouched column with no question behind it stays untouched: a summary of each one is the column tour again.
+
+Do this after every long thread. The best finding is often in the second or third one.
+
 ## Data quality
 
-Meet it when it bites. If a result looks wrong, trace it, fix it there, say what was wrong, and rerun what it affected. Missing values matter when the missingness changes an answer or tells you something about the subject ("no ratings after March - did they stop asking?"). Otherwise leave them out.
+Meet it when it bites. Before building on a column for the first time, check it against another column that limits what it can be - parts add up to the total, a delivery comes after its order. Its own distribution won't tell you: wrong values can look perfectly ordinary until you see whose they are. Check before filtering, since the filter that tidies the chart also throws out the evidence. It's one line, and it belongs in the notebook only if it fails. If a result looks wrong, trace it, fix it there, say what was wrong, and rerun what it affected. Missing values matter when the missingness changes an answer or tells you something about the subject ("no ratings after March - did they stop asking?"). Otherwise leave them out.
 
 A check with something at stake belongs: does the total match the published figure? Are all 543 seats there? Tie it to a fact about the world.
 
@@ -95,6 +105,7 @@ Nobody could have planned that list. The missing value turned up because the sea
 - **Could this have been written without running anything?** If the sequence of questions would be the same whatever the outputs said, it isn't an exploration. Go back to the first output and react to it.
 - **Would any section survive unchanged on a different dataset?** Cut it.
 - **Can each probe name what prompted it** - an earlier output, or a fact or belief about the subject?
+- **Is there a list of things not followed?** If this data can answer any of them, you aren't done.
 - **Are the dead ends still there?** Leave them, and leave the order alone.
 
-In the reply, tell the user what you now understand that you didn't before, what surprised you, what turned out to be nothing, and which branch you'd follow next. Not the row count.
+In the reply, tell the user what you now understand that you didn't before, what surprised you, what turned out to be nothing, and what would need data you don't have. Not the row count.

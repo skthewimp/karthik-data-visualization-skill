@@ -13,6 +13,11 @@
 - Tried by hand on 18 days of metro ridership: daily totals led to a new line's opening, then to which
   old stations lost riders, then to which hours. No model evaluations run.
 - The R skill's skeleton was itself prescribing a row count as the first chunk; removed.
+- Tested with and without the skill on three datasets. It went deeper but stopped when its main thread ran
+  out, leaving questions unasked and columns untouched. Added "coming back to the top" and the column
+  check, then reran on those three and one unseen dataset: several separate threads each time, no column tour.
+- The column check failed its test case: the run looked only at the column's own distribution, then
+  filtered out the bad rows. Reworded to check against another column, before filtering. Not retested.
 
 ## 2026-10-15 - One-among-many threshold
 
