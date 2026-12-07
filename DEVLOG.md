@@ -4976,3 +4976,17 @@ Building a workshop deck surfaced repeated misses that fed back into `karthik-po
 
 <!-- claude-session:319f1396-91e5-4c64-903b-cc275084be57:end -->
 
+<!-- claude-session:8be841c2-3a2a-4731-b12d-f880d30fa140:start -->
+## 2026-12-07 09:59 IST | Claude session `8be841c2-3a2`
+
+### User prompts
+> i want to build a "exploratory notebook" skill. basically right now mosy LLMS, when you ask them to explore data, do a lot of very low value stuff "so many rows, so many missing values" etc. the whole concept of the e...
+> actually test this on a few cases. before-after. a fwe random notebooks from 2026. see wehre github says "authored by claude". let's test this out before fully dploying etc
+> <task-notification> <task-id>a0d502fdf3408dfa2</task-id> <tool-use-id>toolu_01C1Fr7mEaUEtN4pPGZ9MWtT</tool-use-id> <output-file>/private/tmp/claude-501/-Users-Karthik-Documents-work-karthik-data-visualization-skill/8b...
+
+### Work done
+- **The skill now recovers most of what it missed, but it still missed the bad IPL speeds.** I reworded that rule and pushed, but haven't retested the new wording. | Data | Missed last time | This time | |---|---|---| |...
+- Already done: the skill changes are committed and pushed to `main`, and installed for Claude and Codex. I left `naval-or-copilot.pdf` uncommitted, since it's your file and this repo is public.
+- Touched files: `naval-or-copilot.pdf`
+
+<!-- claude-session:8be841c2-3a2a-4731-b12d-f880d30fa140:end -->
