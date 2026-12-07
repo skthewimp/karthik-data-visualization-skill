@@ -4990,3 +4990,4 @@ Building a workshop deck surfaced repeated misses that fed back into `karthik-po
 - Touched files: `naval-or-copilot.pdf`
 
 <!-- claude-session:8be841c2-3a2a-4731-b12d-f880d30fa140:end -->
+
