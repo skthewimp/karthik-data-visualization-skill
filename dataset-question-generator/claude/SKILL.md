@@ -10,7 +10,7 @@ metadata:
 
 Use this before analysis planning or charting. The job is to turn a raw dataset into a short ranked set of good questions.
 
-Own question discovery and ranking only. `karthik-analysis-planner` turns one selected question into an executable contract; `karthik-data-cleaning` owns substantive preparation; `dataviz-selector` chooses a chart only after the question is fixed.
+Own question discovery and ranking only. When asked to explore the data rather than list questions, use `exploratory-notebook`. `karthik-analysis-planner` turns one selected question into an executable contract; `karthik-data-cleaning` owns substantive preparation; `dataviz-selector` chooses a chart only after the question is fixed.
 
 Core sequence:
 

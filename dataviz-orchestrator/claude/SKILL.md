@@ -20,6 +20,7 @@ Record the dataset or existing artifact, question or purpose, audience, medium, 
 ### 2. Route the work
 
 - Discover candidate questions from a raw dataset: `dataset-question-generator`.
+- Explore a dataset by following questions: `exploratory-notebook`.
 - Define an operational question and evidence contract: `karthik-analysis-planner`.
 - Inspect and transform data: `karthik-data-cleaning`.
 - Choose a visual form: `dataviz-selector`.

@@ -57,6 +57,7 @@ chart image -> fix: critique + selector -> data-visualization -> inspect -> your
 - [`karthik-powerpoint-style`](docs/skills/karthik-powerpoint-style.md) - claim-first, sparse analytical slides.
 
 **Before the chart**
+- [`exploratory-notebook`](docs/skills/exploratory-notebook.md) - explore data by following questions, not profiling columns.
 - [`dataset-question-generator`](docs/skills/dataset-question-generator.md) - good questions from a raw dataset.
 - [`karthik-analysis-planner`](docs/skills/karthik-analysis-planner.md) - turn a fuzzy question into metric, denominator, comparison and falsifiers.
 - [`karthik-data-cleaning`](docs/skills/karthik-data-cleaning.md) - inspect, clean in context, inspect again.
@@ -69,7 +70,7 @@ chart image -> fix: critique + selector -> data-visualization -> inspect -> your
 
 ```text
 .
-├── <skill>/{codex,claude}/SKILL.md   # 17 skills, one folder each, a SKILL.md per client
+├── <skill>/{codex,claude}/SKILL.md   # 18 skills, one folder each, a SKILL.md per client
 ├── dataviz_mcp/                      # Optional local stdio MCP: colour, precision
 ├── docs/                             # Human docs, one page per skill
 ├── sync-skills.py                    # Install Codex or Claude skill surfaces

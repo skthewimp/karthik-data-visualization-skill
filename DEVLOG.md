@@ -1,5 +1,19 @@
 # Devlog
 
+## 2026-12-07 - exploratory-notebook
+
+- "right now most LLMs, when you ask them to explore data, do a lot of very low value stuff 'so
+  many rows, so many missing values'... the whole concept of the exploration as a way to understand
+  data is lost." Asked for a skill built from his pre-2026 notebooks.
+- Read about a dozen. The most useful is the 2024 election one, where he narrates why each question follows
+  from the last output (tree, DFS, null next steps, narrative-killing). Some 2025 files were
+  LLM-style and served as the counterexample.
+- The central rule is procedural: no chunk N+1 before seeing the output of chunk N. The
+  reaction table illustrates and is not a checklist.
+- Tried by hand on 18 days of metro ridership: daily totals led to a new line's opening, then to which
+  old stations lost riders, then to which hours. No model evaluations run.
+- The R skill's skeleton was itself prescribing a row count as the first chunk; removed.
+
 ## 2026-10-15 - One-among-many threshold
 
 - "depends upon the numbre of items... up to 5 lines can share a panel, beyond that small

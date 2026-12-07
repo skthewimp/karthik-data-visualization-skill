@@ -1,6 +1,6 @@
 ---
 name: dataset-question-generator
-description: Generate fresh, visualisable analysis questions from a raw tabular dataset. Use when Codex is given a CSV/XLSX/Parquet/database extract and asked what to ask, what to explore, what charts to make, what visualisation workshop prompts to use, or what data stories might be interesting; especially for Karthik-style exploratory analysis where obvious/stale questions should be filtered out before charting.
+description: Generate fresh, visualisable analysis questions from a raw tabular dataset. Use when Codex is given a CSV/XLSX/Parquet/database extract and asked what to ask, what charts to make, what visualisation workshop prompts to use, or what data stories might be interesting; especially for Karthik-style exploratory analysis where obvious/stale questions should be filtered out before charting.
 metadata:
   short-description: Find fresh questions from raw data
   claude-description: Generate fresh, visualisable data questions from raw datasets; reject stale prompts before charting.
@@ -10,7 +10,7 @@ metadata:
 
 Use this before analysis planning or charting. The job is to turn a raw dataset into a short ranked set of good questions.
 
-Own question discovery and ranking only. `karthik-analysis-planner` turns one selected question into an executable contract; `karthik-data-cleaning` owns substantive preparation; `dataviz-selector` chooses a chart only after the question is fixed.
+Own question discovery and ranking only. When asked to explore the data rather than list questions, use `exploratory-notebook`. `karthik-analysis-planner` turns one selected question into an executable contract; `karthik-data-cleaning` owns substantive preparation; `dataviz-selector` chooses a chart only after the question is fixed.
 
 Core sequence:
 

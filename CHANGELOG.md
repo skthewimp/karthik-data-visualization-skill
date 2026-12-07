@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### New skill: exploratory-notebook
+
+- "Explore this data" now means ask, run one probe, look at the output, and let it raise the next
+  question, depth first. Replaces row-count and missing-value EDA.
+- `karthik-r-analysis-style`: starter skeleton no longer opens with row counts and coverage.
+
 ### Notebooks fix figure size per chunk
 
 - `karthik-r-analysis-style`: chart chunks set `fig.width`/`fig.height` in the chunk header, and title,

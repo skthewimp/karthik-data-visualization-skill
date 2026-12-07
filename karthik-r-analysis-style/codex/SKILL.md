@@ -10,7 +10,7 @@ metadata:
 
 Use for R analysis, exploratory `.Rmd`/`.qmd` notebooks, and analytics pipelines. Core rule: this is not generic EDA and not a polished report - it is a working scratchpad where the next chunk follows from what the previous chunk showed.
 
-Own R notebook texture, local precedent, exploratory branching, and R code conventions. `karthik-analysis-planner` owns the analysis contract, `karthik-data-cleaning` owns substantive data preparation and validation, `dataviz-selector` owns final chart choice, `karthik-data-visualization` owns publication chart design, and `chart-explainer` owns notes attached to plots.
+Own R notebook texture, local precedent, and R code conventions. `exploratory-notebook` owns how an exploration proceeds - running one probe, looking at it, and choosing the next question; `karthik-analysis-planner` owns the analysis contract, `karthik-data-cleaning` owns substantive data preparation and validation, `dataviz-selector` owns final chart choice, `karthik-data-visualization` owns publication chart design, and `chart-explainer` owns notes attached to plots.
 
 ## Analyst, not software engineer
 
@@ -197,27 +197,13 @@ read_csv("/absolute/path/file.csv") ->
 dat
 ```
 
-What does coverage look like?
+<first question about the subject, in plain English>
 
 ```{r}
-dat %>%
-  summarise(
-    rows = n(),
-    start = min(date, na.rm = T),
-    end = max(date, na.rm = T),
-    entities = n_distinct(entity)
-  )
+<one probe>
 ```
 
-Which entities matter?
-
-```{r}
-dat %>%
-  count(entity, sort = T) %>%
-  head(20)
+<what it showed, and the question that raises>
 ```
 
-Now take the first promising cut...
-```
-
-Then continue from results; don't fill the rest with hypothetical sections.
+Then continue from results, as in `exploratory-notebook`; don't fill the rest with hypothetical sections.
