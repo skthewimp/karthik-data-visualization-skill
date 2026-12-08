@@ -5004,3 +5004,4 @@ Building a workshop deck surfaced repeated misses that fed back into `karthik-po
 - Removed. `~/Downloads/naval-or-copilot.pdf` is an identical copy, so I moved the one in the repo to the Trash. It was never committed, and the repo is now clean.
 
 <!-- claude-session:50321980-bcfa-422e-b4f6-f8381891d02b:end -->
+
