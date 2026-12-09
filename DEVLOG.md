@@ -1,5 +1,19 @@
 # Devlog
 
+## 2026-12-09 - data-story
+
+- Asked to make a "data story" from one survey question in his style, constructing a data-story
+  style from his Mint columns if none existed. Corrected mid-way: "data story is not a writing
+  skill - it's about how to analyse data for a story", and it belongs in this repo.
+- Read about a dozen Election Metrics and other Mint columns (2013-2018). The shared moves are
+  analytical, not stylistic: news peg then "is it typical?", distrust of the standard metric
+  (median vs average, effective vote share), testing what commentators claimed, comparison with
+  last time, named exceptions, a mechanism by analogy, "does this mean X? Not necessarily".
+- Rules come from the columns, not from the survey case it was first used on. The "try to kill it"
+  step's mention of the collector is general (it applies to any field data) and was what turned up
+  on that case; it is not there because of it.
+- No model evaluations run.
+
 ## 2026-12-07 - No bars in side-by-side columns
 
 - "EXTREMELY hard to read... where you facet bars in different columns, especially when some of the

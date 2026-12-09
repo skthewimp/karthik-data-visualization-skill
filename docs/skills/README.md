@@ -15,6 +15,7 @@ Human-facing guides for the public skills.
 - [`chart-annotations.md`](chart-annotations.md) - explains the chart-annotation skill: what to mark, how to rank, how to word it, where to place it.
 - [`chart-explainer.md`](chart-explainer.md) - explains the chart-explainer skill: the two-line note that travels with a chart or table.
 - [`exploratory-notebook.md`](exploratory-notebook.md) - explains the question-following data exploration skill.
+- [`data-story.md`](data-story.md) - explains the skill for analysing data for a published story.
 - [`karthik-r-analysis-style.md`](karthik-r-analysis-style.md) - explains the R analysis skill: notebook shape, probe sequencing, and working-note register.
 - [`karthik-r-code-style.md`](karthik-r-code-style.md) - explains the R code-layout skill: one pipe per line, right-assigned pipelines, expanded multi-argument calls, and 2-space nested indentation.
 - [`karthik-table-style.md`](karthik-table-style.md) - explains the table-as-visualization craft skill: emphasis, decimal alignment, precision, columns, rules, and conditional formatting.

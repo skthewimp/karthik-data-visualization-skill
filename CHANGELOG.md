@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### New skill: data-story
+
+- "Make a data story out of this" now means the analysis a published piece needs: a peg, the
+  right measure, a test of the reader's obvious explanation, the turn, named exceptions, the
+  check most likely to kill the finding, and two to four beats with a chart each.
+
 ### No bars in side-by-side columns
 
 - `karthik-data-visualization`, `dataviz-selector`, `dataviz-eval`, `karthik-r-analysis-style`: bars
