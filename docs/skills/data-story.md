@@ -1,6 +1,6 @@
 # Data Story
 
-An exploration follows whatever is interesting. A data story has a reader, and the reader arrives with questions and a ready explanation. `data-story` is the analysis between the two: it decides what the story has to show and checks that it holds up.
+Use `data-story` to find the question worth pursuing, test what the data can establish, and decide in what order the reader needs the evidence.
 
 ## Use it
 
@@ -12,18 +12,11 @@ What's the story in this survey result?
 
 ## What it does
 
-- **Starts from a peg.** One specific thing the reader can see, then: is it typical?
-- **Questions the measure.** Averages hide shape, totals hide composition, a "right answer" share hides what everyone else said. Split the headline number before interpreting it.
-- **Tests the obvious explanation.** The cut that would show it if it were true. A flat line where the reader expects a slope is a finding.
-- **Looks for the turn.** Two answers that go together when they shouldn't, a comparison that kills a "new" trend, a decomposition, a mechanism.
-- **Names exceptions.** Specific seats, players, towns.
-- **Tries to kill the finding.** Within comparable units, against the obvious confounder, and against the measurement itself. The result sets how firmly the piece states its claims; fieldwork and collection diagnostics stay in the notebook.
-- **Says what it doesn't mean.**
-- **Chooses two to four beats**, each strong enough for its own chart.
+The skill follows a question through the comparisons it takes to answer it. The next comparison depends on what the previous one leaves unresolved. Once the claim holds up, choose which evidence to show and in what order. One graph may be enough. A collection check may change the claim and stay in the notebook.
 
 ## Where it came from
 
-Karthik's Election Metrics and other columns for Mint (2013-2018): batting averages versus medians, effective vote share in alliances, NOTA, bellwether seats, early counting leads, the BJP's demographic worry. Nearly all follow the same analytical moves: a news peg, a distrust of the standard metric, a test of what commentators were saying, a comparison with last time, named exceptions, and a "does this mean...? Not necessarily" paragraph.
+Karthik's Mint columns take different routes through the evidence. The ATM withdrawal piece builds from visits and rupees per visit to total cash. The rural inflation piece starts with the overall gap and digs into comparable goods. The World Cup schedule piece uses one graph of games played to show the imbalance. These are examples of how a comparison earns its place.
 
 It was first used on a survey question about past returns (December 2026), where testing the obvious explanation (education) gave a flat line, and the check meant to kill the finding showed big collection effects. Those softened the headline figure but stayed out of the public piece.
 
