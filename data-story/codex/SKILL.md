@@ -9,17 +9,17 @@ Use this skill to decide what a reader can learn from a dataset, survey question
 
 ## Find the question
 
-Start with something specific that makes you curious. A claim in the news gives you something to test. An odd fixture, a gap between two lines or an idea borrowed from another field can be just as good. What would you expect given what you know about the subject? What observation would change your mind?
+Start with something specific that makes you curious. A claim in the news gives you something to test. A pattern in the data can raise a question of its own. What would you expect given what you know about the subject? What observation would change your mind?
 
-Work out what to count and what to compare it with. “Withdrawals rose” could refer to the number of trips to the ATM, the rupees taken out each time, or total cash. Each answers a different question. Sometimes the interesting quantity has to be built from the records. A list of fixtures becomes a measure of schedule imbalance once you count how many games each team has played at the same point in the tournament.
+Work out what to count and what to compare it with. “Withdrawals rose” could refer to the number of trips to the ATM, the rupees taken out each time, or total cash. Each answers a different question. Sometimes the interesting quantity has to be built from the records.
 
 ## Follow what the comparison reveals
 
 Look at the result before choosing the next probe. Ask what you still cannot tell from it, and what comparison would settle that. If two explanations fit the same picture, look for a case where they imply different results. A rural–urban inflation gap could come from different shopping baskets or different price changes for the same goods. Even a comparison within “food” leaves that question open if the two food baskets differ. Go down to comparable items, then ask how much of the original gap that evidence explains.
 
-A plausible explanation can survive the test. An expected difference can be absent. An exception is worth following when it exposes how the pattern works or where it breaks. If the question is about a practical consequence, carry the comparison through to that consequence. A model that converts votes to seats can also answer how much votes would have to shift for a majority to change hands. Say which assumptions make that answer conditional.
+A plausible explanation can survive the test. An expected difference can be absent. An exception is worth following when it exposes how the pattern works or where it breaks. If the question is about a practical consequence, carry the comparison through to that consequence. Make clear which assumptions the consequence depends on.
 
-Test the assumption most likely to overturn the finding. Check the denominator, composition, baseline or measurement process according to what the claim depends on. Narrow or drop a claim that fails. Keep fieldwork and collection diagnostics in the working analysis. Tell the reader about a limitation when it changes what they can conclude.
+Test the assumption most likely to overturn the finding. Check the denominator, composition, baseline or measurement process according to what the claim depends on. Narrow or drop a claim that fails. Keep routine diagnostics in the working analysis. Show a measurement choice or check when the reader needs it to understand the finding.
 
 ## Choose what the reader sees
 
