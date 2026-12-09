@@ -52,7 +52,7 @@ Before writing, run the check most likely to overturn the main finding:
 - Does it survive the obvious confounder?
 - Could the measurement have produced it: question wording, option order, a definition, the collection process?
 
-If the finding weakens, say how much and narrow the claim. If the data collection itself turns out to drive the answer, that becomes part of the story, not a footnote.
+If the finding weakens, say how much and narrow the claim. The check decides how firmly the piece states things; its machinery stays in the notebook. A public piece doesn't air fieldwork or collection diagnostics (who collected what, coder or interviewer effects). Soften or drop the claim they undermine instead.
 
 ## 7. What it doesn't mean
 

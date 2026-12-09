@@ -13,6 +13,9 @@
   step's mention of the collector is general (it applies to any field data) and was what turned up
   on that case; it is not there because of it.
 - No model evaluations run.
+- Same day: "don't do things 'by interviewer' etc. this is for public consumption. these gory
+  details don't need to be exposed". Step 6 said a collection effect becomes part of the story;
+  reversed. The check sets how firm the claims are, and its machinery stays in the notebook.
 
 ## 2026-12-07 - No bars in side-by-side columns
 

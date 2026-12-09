@@ -17,7 +17,7 @@ What's the story in this survey result?
 - **Tests the obvious explanation.** The cut that would show it if it were true. A flat line where the reader expects a slope is a finding.
 - **Looks for the turn.** Two answers that go together when they shouldn't, a comparison that kills a "new" trend, a decomposition, a mechanism.
 - **Names exceptions.** Specific seats, players, towns.
-- **Tries to kill the finding.** Within comparable units, against the obvious confounder, and against the measurement itself.
+- **Tries to kill the finding.** Within comparable units, against the obvious confounder, and against the measurement itself. The result sets how firmly the piece states its claims; fieldwork and collection diagnostics stay in the notebook.
 - **Says what it doesn't mean.**
 - **Chooses two to four beats**, each strong enough for its own chart.
 
@@ -25,7 +25,7 @@ What's the story in this survey result?
 
 Karthik's Election Metrics and other columns for Mint (2013-2018): batting averages versus medians, effective vote share in alliances, NOTA, bellwether seats, early counting leads, the BJP's demographic worry. Nearly all follow the same analytical moves: a news peg, a distrust of the standard metric, a test of what commentators were saying, a comparison with last time, named exceptions, and a "does this mean...? Not necessarily" paragraph.
 
-It was first used on a survey question about past returns (December 2026), where testing the obvious explanation (education) gave a flat line, and the check meant to kill the finding showed that the interviewer mattered more than anything about the respondent.
+It was first used on a survey question about past returns (December 2026), where testing the obvious explanation (education) gave a flat line, and the check meant to kill the finding showed big collection effects. Those softened the headline figure but stayed out of the public piece.
 
 ## Related skills
 
