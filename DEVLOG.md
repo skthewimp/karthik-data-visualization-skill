@@ -5070,4 +5070,16 @@ Building a workshop deck surfaced repeated misses that fed back into `karthik-po
 
 <!-- claude-session:50321980-bcfa-422e-b4f6-f8381891d02b:end -->
 
+<!-- claude-session:73d08d91-ba2e-40ba-b2c4-4f517003a36f:start -->
+## 2026-12-11 16:29 IST | Claude session `73d08d91-ba2`
 
+### User prompts
+> one thing i'm not very happywtih - which i need to embed inSOMESKILL here - is on how to pick what model to use when there are competing models. and how to improve the modesl. the way most people dothis (and hence mos...
+> yeah first mine and see how it does. before pushing
+> <task-notification> <task-id>ad3c95bbf5b2895e9</task-id> <tool-use-id>toolu_01CsX5wsWN1QXrsMpjy3W7KX</tool-use-id> <output-file>/private/tmp/claude-501/-Users-Karthik-Documents-work-karthik-data-visualization-skill/73...
+
+### Work done
+- The skill is better for your Delhivery method, and I'd ship it now. The last supermarket run found the April change too, so both runs with the second-look step caught it. **What each version found on the two new cases...
+- `model-diagnosis` is committed, pushed to GitHub (`cc88568`) and installed for both Claude and Codex. The four related skills that point to it are updated in both too, and I checked that the installed copies match the...
+
+<!-- claude-session:73d08d91-ba2e-40ba-b2c4-4f517003a36f:end -->
