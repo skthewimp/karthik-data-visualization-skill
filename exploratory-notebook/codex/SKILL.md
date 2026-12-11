@@ -7,7 +7,7 @@ description: Explore a dataset by following questions rather than profiling it -
 
 Use when someone hands over data and says "explore this", "what's in here", "build an exploratory notebook", or wants to keep digging in one. The goal is to understand whatever the data is about - the election, the shops, the commuters. Describing the file (rows, columns, missing values, a histogram per column) is not exploration.
 
-Own which question comes next. Notebook texture and R idiom belong to `karthik-r-analysis-style`, the note under a plot to `chart-explainer`, substantive cleaning to `karthik-data-cleaning`. Don't open with a ranked question list or an analysis contract: here questions come out of the output.
+Own which question comes next. Notebook texture and R idiom belong to `karthik-r-analysis-style`, the note under a plot to `chart-explainer`, substantive cleaning to `karthik-data-cleaning`, and working out where a model goes wrong to `model-diagnosis`. Don't open with a ranked question list or an analysis contract: here questions come out of the output.
 
 ## The loop
 

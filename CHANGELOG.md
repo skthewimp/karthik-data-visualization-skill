@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### New skill: model-diagnosis
+
+- "Which model is better?" and "how do I improve this model?" now start from the errors
+  themselves: read individual cases the model got wrong, generalise to kinds of case, find out why,
+  and make the change that follows from the reason. Average scores come last.
+- `dataviz-orchestrator`, `exploratory-notebook`, `karthik-analysis-planner` and
+  `karthik-r-analysis-style` hand model questions to it.
+
 ### New skill: data-story
 
 - "Make a data story out of this" now means the analysis a published piece needs: a peg, the

@@ -61,6 +61,7 @@ chart image -> fix: critique + selector -> data-visualization -> inspect -> your
 - [`data-story`](docs/skills/data-story.md) - the analysis a published data story needs: peg, measure, the reader's explanation tested, the turn, a check that could kill it.
 - [`dataset-question-generator`](docs/skills/dataset-question-generator.md) - good questions from a raw dataset.
 - [`karthik-analysis-planner`](docs/skills/karthik-analysis-planner.md) - turn a fuzzy question into metric, denominator, comparison and falsifiers.
+- [`model-diagnosis`](docs/skills/model-diagnosis.md) - choose between models, or improve one, from where the errors are rather than average scores.
 - [`karthik-data-cleaning`](docs/skills/karthik-data-cleaning.md) - inspect, clean in context, inspect again.
 
 **R style**
@@ -71,7 +72,7 @@ chart image -> fix: critique + selector -> data-visualization -> inspect -> your
 
 ```text
 .
-├── <skill>/{codex,claude}/SKILL.md   # 19 skills, one folder each, a SKILL.md per client
+├── <skill>/{codex,claude}/SKILL.md   # 20 skills, one folder each, a SKILL.md per client
 ├── dataviz_mcp/                      # Optional local stdio MCP: colour, precision
 ├── docs/                             # Human docs, one page per skill
 ├── sync-skills.py                    # Install Codex or Claude skill surfaces

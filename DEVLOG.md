@@ -1,5 +1,53 @@
 # Devlog
 
+## 2026-12-11 - model-diagnosis
+
+- "the way most people do this (and hence most LLMs do this) is to just look at averages of
+  metrics... the way I do it is by looking at distributions - is there a pattern to where the model
+  is doing well or badly? what can we learn from that?" Then: mine old notebooks first, and see how
+  it does before pushing.
+- A new skill because none of the others owned it. Main source: the 2019 service-request
+  forecasting notebooks. Also the 2026 first-week film forecast, the 2018 ticket-demand notebook
+  (sold-out shows hide demand, so the actual is capped) and the 2016 regression teaching notebook
+  (errors plotted against each predictor). Some older workshop notebooks do compare models on
+  accuracy alone; not copied.
+- Tried with and without the skill, Sonnet, one run each, on Bangalore daily maximum temperature,
+  tennis Elo and made-up store sales where the errors are pure noise. Both arms mostly reached the
+  same choice. With the skill, runs read named misses and said what was still missing, but they ran
+  cuts in batches, made tables of average error by group, and did not always open their plots.
+- Two changes came out of that: one look at a time, and a table of average error by group is still
+  averages. Also a line that blending two models explains nothing, since nearly every run went
+  straight to a blend. Checked on an unlike case, two explanatory regressions of diamond prices:
+  the skill run went on to the errors left after the fix, which the run without it did not.
+- "it works primarily for BUSINESS kinds of models, not scientific ones with 'high dimensions'".
+  Scope added to the skill and its descriptions.
+- "test this on some VALID cases. not like tennis". Three real ones, with and without the skill,
+  Sonnet, one run each, with no hint of the known causes. Daily units on delivery apps: the skill run
+  traced a spike to free samples booked as sales, removed them and compared again; the run without it
+  called the spike a launch. Service requests by city: the skill run found that cities are wrong in
+  the same direction every month and suggested plans are mapped to the wrong city; the run without
+  it missed that. First-week film audiences: level. Both found that films opening before Friday are
+  over-estimated; neither found the film-by-film reasons in the notebook, and the skill run got the
+  direction of its worst miss backwards.
+- "let's see if we can improve further", then "I'd ask the team to pull up INDIVIDUAL CASES where the
+  model mispredicted. look at a bunch of those and generalise to see patterns". `Look` now starts from
+  individual cases: read a bunch whole, pile them by reason, count the pile on all rows, then set
+  those aside and read a fresh bunch. Sonnet throughout; one run per cell unless stated.
+  - Two new cases built after the first of these edits. Event tickets: reading cases explained the big
+    under-forecasts (tickets that went on sale just before the cutoff), which the other skill
+    versions called unpredictable. Supermarket daily sales: the weekly peak moved from Sat-Sun to
+    Fri-Sat in April. The run without the skill missed it, the older skill versions found it, and the first version
+    built on individual cases stopped at its first reason and missed it. With the fresh bunch added,
+    two runs out of two found it.
+  - Not better everywhere. Service requests came out about level with the older version, films still
+    miss the smaller language versions, and the ticket run with the final wording saw the late
+    tickets but didn't count them. Most runs don't list a separate fresh bunch in their steps.
+  - Trimmed for length afterwards; the trimmed wording has not been rerun.
+- Open fault: on tennis, no run worked out why the worst misses happen. Established favourites
+  returning after six months or more win far less often than Elo expects, in both halves of the
+  decade. One run saw the worst names and called them noise. An added line about following leads
+  did not change this and was removed.
+
 ## 2026-12-09 - data-story
 
 - Asked to make a "data story" from one survey question in his style, constructing a data-story

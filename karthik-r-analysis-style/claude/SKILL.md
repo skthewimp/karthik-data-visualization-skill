@@ -64,7 +64,7 @@ Classify the family before writing, so one Karthik pattern isn't over-applied to
 - **Article/story scratchpad:** one claim or curiosity; rough prose; quick tables/plots; export only if feeding article/chart.
 - **Client diagnostic:** stakeholder problem list, source-of-truth decisions, metric definitions, criteria scoring, business-native cuts.
 - **Metric scan:** broad scan only when metrics are domain-native (`GMV`, `AOV`, `DAU`, conversion, burn, incidence, active plans), not generic columns.
-- **Forecast/model calibration:** functions and repeated evaluation allowed; keep reasoning about bias, seasonality, holdout, ratios, horizons visible.
+- **Forecast/model calibration:** functions and repeated evaluation allowed; keep reasoning about bias, seasonality, holdout, ratios, horizons visible. `model-diagnosis` owns reading the errors and choosing between models.
 - **Algorithm/product experiment:** end-to-end functions allowed (dynamic pricing, Elo, structural breaks, parsers); still explain assumptions and check intermediate objects.
 - **Text/NLP parsing:** helper functions are normal; still inspect raw lines and samples before abstraction.
 - **Chart recreation/graphic hunt:** start from target visual/question; iterate aesthetics and anomalies; export only when the output is the point.

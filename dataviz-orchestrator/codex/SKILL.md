@@ -22,6 +22,7 @@ Record the dataset or existing artifact, question or purpose, audience, medium, 
 - Discover candidate questions from a raw dataset: `dataset-question-generator`.
 - Explore a dataset by following questions: `exploratory-notebook`.
 - Define an operational question and evidence contract: `karthik-analysis-planner`.
+- Choose between models or improve one: `model-diagnosis`.
 - Inspect and transform data: `karthik-data-cleaning`.
 - Choose a visual form: `dataviz-selector`.
 - Implement style, labels, layout, and export: `karthik-data-visualization`.
