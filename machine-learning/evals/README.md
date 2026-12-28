@@ -11,6 +11,6 @@ python score.py OUT_DIR repair_visits
 
 Building and scoring need pandas, scikit-learn and seaborn. Running and scoring need Claude Code.
 
-A run takes 1 to 7 minutes and a few can go at once. Read `report.txt` and `case-notes.md` as well as the scores: did it open cases, and are the reasons in the notes real? Larger models find most of the planted causes without any skill, so try a smaller one when you want to see a difference.
+A run takes 1 to 7 minutes and a few can go at once. Read `report.txt` and the trace as well as the scores: did it open cases, and are the reasons it gives real? Larger models find most of the planted causes without any skill, so try a smaller one when you want to see a difference.
 
 These are test cases and not a specification. Don't add a rule to the skill because one of them failed (see [`docs/what-not-to-do.md`](../../docs/what-not-to-do.md)).

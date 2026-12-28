@@ -1,5 +1,17 @@
 # Devlog
 
+## 2026-12-28 - machine-learning, constructing models
+
+- Feedback from using it on another modelling job: "strong on diagnosing errors but weak on constructing models".
+  Asked for the estimand, how observations are generated, how variables are built and combined, why the model
+  gives an answer, isolated changes and regressions, and "teach judgement, not a workflow".
+- Rewritten around those. Removed: dozens of cases a side, the compulsory `case-notes.md`, reading before any
+  group-by, score last in the report, stop when a fresh lot gives nothing. The need to look at cases, and to
+  keep track of which case led to which idea, stays.
+- Not run on the test problems. The results in the entry below are for the earlier wording. The
+  fixed order and the notes file were what got Haiku to read cases when choosing between models, so that is
+  the thing to watch.
+
 ## 2026-12-28 - machine-learning, replacing model-diagnosis
 
 - "LLMs... look at aggregate statistics and just keep saying, hey, I improved the model". Asked for a skill

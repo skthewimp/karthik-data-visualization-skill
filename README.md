@@ -62,7 +62,7 @@ chart image -> fix: critique + selector -> data-visualization -> inspect -> your
 - [`data-story`](docs/skills/data-story.md) - the analysis a published data story needs: peg, measure, the reader's explanation tested, the turn, a check that could kill it.
 - [`dataset-question-generator`](docs/skills/dataset-question-generator.md) - good questions from a raw dataset.
 - [`karthik-analysis-planner`](docs/skills/karthik-analysis-planner.md) - turn a fuzzy question into metric, denominator, comparison and falsifiers.
-- [`machine-learning`](docs/skills/machine-learning.md) - build, improve or choose a model by reading the cases it gets wrong, not by tuning and chasing scores.
+- [`machine-learning`](docs/skills/machine-learning.md) - build, improve, explain or choose a model from how the data arose and what it does to actual cases, not by chasing scores.
 - [`karthik-data-cleaning`](docs/skills/karthik-data-cleaning.md) - inspect, clean in context, inspect again.
 
 **R style**

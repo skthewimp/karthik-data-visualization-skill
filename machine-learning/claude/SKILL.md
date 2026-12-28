@@ -1,68 +1,67 @@
 ---
 name: machine-learning
-description: Build, improve or choose a model by reading the cases it gets wrong, not by tuning and chasing scores. Use to improve a model, raise AUC or accuracy, cut error, or pick between models.
+description: Build, improve, explain or choose a model by thinking about how the data arose and reading actual cases, not chasing scores. Use for any modelling, better AUC or accuracy, or picking between models.
 ---
 
 # Machine Learning
 
-Stirring the pile is what most people do with a model that isn't good enough: try another algorithm, tune it, throw in more features, and keep whatever moves the AUC. You end up with a slightly higher number and no idea what the model gets wrong.
+Stirring the pile is trying algorithms, settings and features until the score moves. You end up with a slightly better number and no idea what the model knows or whether it answers the question.
 
-Do this instead, whether you are building a model, improving one or choosing between several. Open up the cases the model got wrong, read them one by one, work out what it didn't know, and tell it that. The model can stay a black box. The data isn't one.
+A model is a simplified account of how something works. Building one means deciding what to keep and what to leave out, and those decisions come from the problem and the data. The algorithm is usually the easy part.
 
-It works when a row is something a person can look up and explain: an order, a customer, a loan, a shop's day. For images, audio, embeddings or thousands of unnamed features a row tells you little, so say so and use that field's methods.
+This is for data where a row is something a person can look up and explain: an order, a customer, a shop's day. With images, embeddings or thousands of unnamed features a row tells you little, so say so and use that field's methods.
 
-## Get to the misses quickly
+## What are we estimating?
 
-Use the model you've been given, or fit a plain one with the obvious variables. Don't polish it. It is there to be wrong in useful ways.
+The column you've been given may not be the thing you want to know. Sales aren't demand when the shelf was empty. Say what the quantity is, for what unit, over what period and compared with what. If the target is only a stand-in, say how it can mislead.
 
-Make one table with every case: the actual, what the model said, the signed error, and everything known about the case, including columns the model never used. If the model will be used on new cases, the predictions must come from a fit that hadn't seen the case. If it exists to explain the data in hand, use its residuals on all of it.
+Know what the model is for, because it changes what counts as good:
 
-Plot actual against predicted, and the errors themselves. For a yes/no model, plot the predicted probabilities separately for the yeses and the noes. Open the picture. Is the model a little wrong everywhere or very wrong somewhere? In which direction?
+- A descriptive model explains or adjusts the data in hand. Use the whole relevant dataset, and context from the same time if it helps to explain. What matters is whether the estimates mean what you say they mean and what the residuals still hold. An association in it isn't a cause.
+- A predictive model will meet cases it hasn't seen. Use only what will be known at that moment, and judge it on cases that played no part in building it, set apart the way the future will be.
+
+Don't put a descriptive model through a prediction contest, or offer a good fit as proof that something will predict.
+
+## How did each row get here?
+
+Someone or something produced every record. Who gets into the data and who never does? Which values were measured, typed in, filled by default or worked out from others? Did an earlier decision, perhaps by an older model, shape what we see?
+
+Rows are often not separate pieces of evidence. The same customer, day or shop repeated many times is less information than it looks. And a blank, a zero and "didn't happen" are different things.
+
+## Building variables
+
+A variable should stand for something that could plausibly move the outcome. Ask what someone who knows the business would look at, then construct that: a rate and not a count when exposure differs, a change when the level is history, a gap from what is usual for that shop, a mismatch between two fields.
+
+Think about how variables act together. Do they add up, multiply, or matter only when something else is true? Does the effect level off? Putting in a consequence can wipe out the effect you're after. Putting in something recorded after the outcome, or worked out from it, gives a wonderful fit that means nothing.
+
+Choose the form that matches this, and let the simplest one that does the job win. Where some groups have little data, let them borrow from the rest. A flexible algorithm can find shapes you didn't think of, but it can't tell you that a variable is badly defined.
 
 ## Read the cases
 
-This is the main work, and it comes before any table of averages by group or by cutoff. A group-by only finds what you already thought to group by. A case shows you things you hadn't thought of.
+A case shows you what you hadn't thought to look for. So look at individual cases before you theorise and whenever you're stuck.
 
-Pull up the misses on each side separately: too high and too low, or false alarms and the ones it missed. With several models, pull up the cases where they disagree most, and those they all get wrong. For a yes/no model start with those it was most confident about. Take dozens on each side. You can read faster than a team of analysts can, and a team would do a couple of hundred. Mix ordinary bad misses with the very worst, which may all be one freak event.
+Open what the model gets wrong, in both directions, and read each case whole: every field, the text, the log, the rows around it, a similar case that went right. Would someone who works there find the record believable? Is the model wrong, or the recorded outcome? Look at some it gets right too, since it can be right for a bad reason. Read enough that reasons start to repeat, and keep track of which cases led you to which idea, so that someone else can check.
 
-Print each case whole, one field per line, so that nothing is cut off. Go through every field, above all those no model has used, and read text as text. With it, print what surrounds it: its log or transactions, the rows just before and after, other records of the same customer, shop or product, whatever else was going on that day. The reason is often in another row or another table. Put a similar case the model got right next to it and ask what is different.
+Then generalise. What kind of case is this? How common is it across all the data, and is the model wrong on most of them? An idea from a few cases is a guess until something else it implies turns out to be true.
 
-Read as someone who works there would. Does this record make sense? Do its fields agree with each other? What would I have predicted, and what am I seeing that the model isn't? Is it the model that's wrong, or the recorded outcome?
+The remedy follows from the reason. The model may lack a variable or have the wrong shape. The record or the outcome may be wrong. It may be a different population that needs its own model. Or nobody could have known. "Noise" is a conclusion you reach after looking.
 
-Keep notes in a file, `case-notes.md`, one line a case: its id, what happened, what the model said, and why you think it missed. Write them as you read, before you count, group or refit anything. Write from reading the case and not from a script that fills in reasons. "Don't know" is a fair entry. "Noise" isn't, until you've looked.
+## Why does it say that?
 
-## From cases to kinds of case
+Take a particular answer and trace it. Which inputs pushed it up or down, and against what baseline? Change one input and see if the answer moves the way it should. Compare two cases that look alike and got different answers.
 
-Put the cases with the same reason together and name each pile in words the business would use. Then go to all the data, including what the model got right. How many cases are of this kind? Are they mostly wrong, and in the same direction? How much of the total error do they carry? Often there's no column for it and you have to build one from a name, a note, a date, a sequence of events, or two fields that contradict each other.
+Coefficients, importances and contributions describe the model and not the world. When variables overlap they share or trade credit, and a sign can flip because of what else is in there. If you can't explain an answer to someone in the business, find out why before you trust it.
 
-A reason you read off a few cases is a guess. If it's true, what else should be visible? Look there, and check that it holds in another period or place. Drop the ones that don't. With few cases or many guesses, some will look good by luck.
+## Changing it
 
-Then choose what to do about each pile:
+Change one thing at a time, for a reason, and say which cases it ought to affect.
 
-- The model doesn't know something: give it the variable, in the form the cases suggest.
-- The record is wrong (units, dates, duplicates, merged entries): repair it, or leave it out of the fit and say so.
-- The outcome is wrong (late, capped, missing, recorded elsewhere): the model may be right. Correct the outcome or stop fitting and scoring on it.
-- It's a different kind of thing altogether: model it separately, or don't use the model there.
-- It could not have been known at the time of prediction: leave it, and say so.
+Then compare old and new on the same cases. Which got better, which got worse, and are they the ones you expected? Regressions deserve as much reading as improvements: they show what the old model had right. A small overall gain can hide a swap of cheap mistakes for expensive ones. If the score rose and the cases you were fixing are still wrong, your reason was wrong.
 
-## Change, look again, repeat
+Tuning is fine for a model you already understand. It doesn't replace understanding one.
 
-Before refitting, say which cases should get better. Afterwards pull up those same cases. Did they? What got worse? If the score went up and those cases are still wrong, your reason was wrong.
+## Choosing and trusting
 
-Then set aside what you can explain and read a fresh lot from what the new model gets wrong. The first reasons you find are the loud ones, and they hide the others. Stop when a fresh lot gives you no reason that repeats. Then say the data has no more to give. Don't dress up a tiny change in the score as an improvement, and don't start tuning because someone wants a bigger number. More would need information that isn't in the data, so say what that might be.
+Two models with the same score can be wrong about different things. Read where they disagree. Then go by what the mistakes cost: which direction hurts more, which cases carry the money, whether a rare huge miss is worse than many small ones. You may want different models for different cases.
 
-Now is the time to try another algorithm, if the cases suggest one: a bend or a combination the present one can't follow.
-
-The cases that gave you the idea can't also prove it. Keep some aside that you haven't read.
-
-## Choosing between models
-
-Where they disagree, who is right, and on what kind of case? What they all get wrong shows what none of them knows.
-
-Two models with the same score can be wrong about completely different things, and those mistakes don't cost the same. Find out what each kind of mistake costs, in money or whatever matters here, and set the cutoff and the choice by that. The answer may be one model for some cases and the other for the rest. If they're wrong in the same places, take the simpler one.
-
-## What to report
-
-Lead with the kinds of case the model was getting wrong, with a real example of each, why, and what you did. Then what it still gets wrong and where it shouldn't be trusted. Then what someone has to fix at the source or find out. The overall score comes last, in a line, next to what it means in actual cases.
-
-If your report would read the same without having opened a single case, go back and open some.
+A score is a summary of cases, so use one that reflects those costs and never let it stand alone. Say what the model is estimating, what drives it, what kinds of case it gets wrong, and where it shouldn't be used. If what remains has no pattern you can explain, say that better answers need information you don't have, and what that might be.

@@ -1,6 +1,6 @@
 # Machine Learning
 
-Use `machine-learning` to build, improve or choose a model. It works by opening the cases the model got wrong and reading them, rather than trying algorithms and settings until the AUC moves.
+Use `machine-learning` to build, improve, explain or choose a model. It asks what is being estimated and how the data came about, builds variables that mean something, and reads actual cases, rather than trying algorithms and settings until the AUC moves.
 
 ## Use it
 
@@ -12,15 +12,19 @@ Why is this forecast so bad for small stores?
 
 It is meant for models where a row is an order, a customer or a shop's day that someone can look up and explain. It is not meant for images, embeddings or thousands of unnamed features, where reading a row tells you little.
 
-It works on forecasts (errors on cases the model hasn't seen) and on explanatory models (residuals on all the data).
+It treats descriptive models (the whole dataset, residuals, what the estimates mean) and predictive ones (only what is known at the time, judged on unseen cases) as different jobs.
 
 ## What it does
 
-A plain model is fitted, or the existing one used, only to get some misses. Dozens are pulled up on each side and read whole, along with whatever surrounds them: the log, the rows before and after, the same customer's other records, a similar case that went right. Notes go into `case-notes.md`, one line a case, so you can see what was read and argue with it.
+It teaches judgement and doesn't lay down steps. The parts are:
 
-Cases with the same reason become a pile, and each pile is counted on all the data. The remedy depends on the pile. The model may lack a variable, or the record may be wrong, or the outcome itself may be. Then the same cases are pulled up again to see if they got better, and a fresh lot is read from what is still wrong. When nothing repeats, it says the data has no more to give.
-
-The report leads with the kinds of case, with examples. The score comes last.
+- What the target really measures, and what the model is for
+- How each row came to exist, and who never makes it into the data
+- Variables that stand for something, and how they act together
+- Reading individual cases whole, and generalising from them
+- Tracing why the model gives a particular answer
+- Changing one thing at a time, and reading what got worse as well as what got better
+- Choosing by what the mistakes cost
 
 ## Where it came from
 

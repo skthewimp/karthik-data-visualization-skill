@@ -18,12 +18,12 @@
 
 ### New skill: machine-learning (was model-diagnosis)
 
-- "Improve this model", "the AUC isn't good enough" and "which model is better?" now start from the
-  individual cases the model got wrong: read dozens whole, with what surrounds them, note why each was
-  missed, generalise to kinds of case, and fix the cause. No tuning or algorithm shopping before that. Scores
-  come last.
-- Rewritten and renamed. It now loads when someone asks for a better score, covers yes/no models properly,
-  leaves a `case-notes.md` you can check, and says what to do when the record or the outcome is what's wrong.
+- Covers building a model as well as improving one: what is being estimated, how the observations arose, how
+  variables are constructed and combined, and why the model gives a particular answer.
+- Reads individual cases to get ideas and to test them, in place of tuning and score-chasing. Changes are
+  made one at a time, and what got worse is read as closely as what got better.
+- Descriptive and predictive models are treated as different jobs. No fixed steps, sample sizes, output files or
+  stopping rules.
 - Eight test problems in `machine-learning/evals`, with scripts to run and score them.
 - `dataviz-orchestrator`, `exploratory-notebook`, `karthik-analysis-planner` and
   `karthik-r-analysis-style` hand model questions to it.
