@@ -1,26 +1,30 @@
 # Dashboard Design
 
-Use `dashboard-design` when several numbers or charts are going on one page. It decides whether that should be a dashboard at all, who it is for, what goes on it and what to leave out. The chart skills take over for each chart.
+Use `dashboard-design` once you know you want a dashboard. It covers what goes on the page, how it is arranged and what stands out. The chart skills take over for each chart.
 
 ## Use it
 
 ```text
-What should go on this sales dashboard?
-Is this dashboard any use to the CEO?
+Design a dashboard for these 20 sales metrics.
+Different teams use this dashboard for different things. Rearrange it.
 Review this dashboard. Is it a data puke?
 ```
 
 ## What it does
 
-A dashboard is a reporting tool. It shows the same things in the same format so that somebody can see at a glance what is happening. The skill first asks whether that is what the reader needs. Numbers that change while you watch deserve a live dashboard. Numbers that change once a day or a week can be a dated report. Someone who wants to be told what to do needs a briefing, and someone asking why needs an analysis.
+People come to the same dashboard for different things, so everything they need has to be there. A report can show five metrics out of twenty. If a dashboard does that, somebody else's metric has gone missing.
 
-After that it is mostly about restraint: one kind of reader for each page, few filters, no cuts added just because they explained last month's problem, and old dashboards shut down. Every number has something to be read against, and the unusual ones stand out.
+So the skill starts by listing every metric, breakdown and time period the page has to hold, and checks the finished page against that list. In between it is mostly arrangement: group by subject, show similar metrics the same way, keep things in the same place, and don't hide numbers behind dropdowns when they can be shown together. Every number has something to be read against, and the unusual ones stand out.
 
-At the end it opens the real page on the device the reader will use, and checks that five seconds is enough.
+A public dashboard gets a few more things: the full data as a clean file, a way to look up your own city or topic, and a link for every view.
+
+At the end it opens the real page and looks for what a few different readers would each have come for.
 
 ## Where it came from
 
-Karthik's own writing, mainly [Periodicals and Dashboards](https://www.noenthuda.com/2019/07/01/periodicals-and-dashboards/) (2019), [Decisions using dashboards](https://artofdatascience.substack.com/p/decisions-using-dashboards-part-one), [Dashboard Sprawl](https://artofdatascience.substack.com/p/dashboard-sprawl) and [Dashboards are fundamentally backward-looking tools](https://artofdatascience.substack.com/p/dashboards-are-fundamentally-backward) (2024), and [Dashboards will get leapfrogged](https://artofdatascience.substack.com/p/dashboards-will-get-leapfrogged) (2026). The term "data puke" is from Avinash Kaushik's [2014 post](https://www.kaushik.net/avinash/digital-dashboards-strategic-tactical-best-practices-tips-examples/). He wants insights, actions and business impact on the dashboard itself. Here those go in the briefing.
+Karthik's direction that a dashboard has to carry everything its different users need, and his writing, mainly [Periodicals and Dashboards](https://www.noenthuda.com/2019/07/01/periodicals-and-dashboards/) (2019), [Decisions using dashboards](https://artofdatascience.substack.com/p/decisions-using-dashboards-part-one), [Dashboard Sprawl](https://artofdatascience.substack.com/p/dashboard-sprawl) and [Dashboards are fundamentally backward-looking tools](https://artofdatascience.substack.com/p/dashboards-are-fundamentally-backward) (2024), and [Dashboards will get leapfrogged](https://artofdatascience.substack.com/p/dashboards-will-get-leapfrogged) (2026). The term "data puke" is from Avinash Kaushik's [2014 post](https://www.kaushik.net/avinash/digital-dashboards-strategic-tactical-best-practices-tips-examples/). He wants fewer metrics, with insights, actions and business impact on the dashboard itself. This skill keeps all the metrics, and only reports.
+
+The part on public dashboards is from Aman Bhargava's VizChitra 2026 talk, [Dashboards of our Discontent](https://www.youtube.com/watch?v=Wv07zvMvHFk).
 
 ## Related skills
 

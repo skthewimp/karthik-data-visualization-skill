@@ -1,53 +1,64 @@
 ---
 name: dashboard-design
-description: Plan, build, extend or review a dashboard, KPI page, scorecard, monitoring screen or recurring report. Use when deciding whether something should be a dashboard at all, who it is for, what goes on it and what to leave out, or whether an existing dashboard is useful. Not for styling a single chart.
+description: Design, build, extend or review a dashboard, KPI page, scorecard or monitoring screen. Use when arranging many metrics on one page for users with different needs, so that everything is present, each user can find theirs, and the unusual stands out. Not for styling a single chart.
 ---
 
 # Dashboard Design
 
-Use when planning, building, extending or reviewing a page that shows several numbers or charts together.
+Use when designing, building, extending or reviewing a page that shows several numbers or charts together.
 
-A dashboard reports. It shows the same few things in the same format, again and again, so that someone who knows the business can see at a glance what is happening. It isn't an analysis tool. Most bad dashboards come from asking one to be both, or from making one page serve everybody. What results is a data puke (Avinash Kaushik's term): plenty of numbers, and the reader has to find what matters.
+Start from the decision to have a dashboard. Whether there should be one isn't this skill's question.
 
-This skill is about the page: whether it should exist, who it is for, what goes on it, how it is arranged and what it draws attention to. It doesn't decide how any single chart looks. `dataviz-selector` chooses each chart's form, `karthik-data-visualization` styles it, `dataviz-critique` reviews it, and `karthik-table-style` handles tables.
+Many people use the same dashboard, and they come to it for different things. So everything they need has to be on it. A report or a presentation can pick the five metrics out of twenty that make its point. A dashboard can't, because the fifteen left out are what somebody else came for. The job is to arrange all twenty so that each reader quickly finds their own, and nobody misses what is unusual.
 
-## Check that it should be a dashboard
+This skill is about the page: what is on it, how it is arranged and what it draws attention to. It doesn't decide how any single chart looks. `dataviz-selector` chooses each chart's form, `karthik-data-visualization` styles it, `dataviz-critique` reviews it, and `karthik-table-style` handles tables.
 
-Name the reader, what they do with the numbers, and how often those numbers change. Then choose:
+## List everything that has to be there
 
-| The reader needs to | Make |
-|---|---|
-| Watch something as it happens, and step in | A live dashboard |
-| Follow the same numbers every day, week or month | A dated report, sent at that frequency and kept. Each edition adds to the last one instead of overwriting it |
-| Be told what happened and what to do about it | A briefing: an analyst's findings in words, with the charts that support them |
-| Find out why, or ask questions of their own | An analysis, or an explorer for someone with the time and context to use it |
+- Write down every metric, breakdown and time period that was asked for, or that the existing page has. The design has to hold all of them.
+- Don't drop one because it looks minor, hasn't moved or spoils the layout. If something seems unnecessary, say so and let the owner decide.
+- The same number shown in two places can become one, as long as nothing is lost.
+- Find out who the different readers are and what each comes for. That decides the grouping, not what gets left out.
+- Use one definition for each metric across the page, and label it as what it is.
 
-The same page can't do all four. Senior people mostly want the briefing, and giving them an explorer leaves them with the analyst's job. If what was asked for is the wrong one of these, say so before building.
+## Arrange it so that people can find things
 
-## Make it for one kind of reader
+- Group metrics by subject, in the terms the readers use. Put things that are read together next to each other.
+- Show similar metrics the same way: same layout, same time periods, same order. A reader who has understood one has then understood them all, and many more fit.
+- Put what most readers want first, and give it more room. Everything else stays visible, only quieter.
+- Take space from decoration, repeated legends and empty boxes before taking it from the metrics.
+- Keep everything in the same place from one day to the next, so that a regular reader knows where to look.
+- If it can't all fit legibly on one page, split it by subject. Keep every headline number on the first page, with the detail behind it.
 
-- Give different readers different pages, built on the same metric definitions so that their numbers agree.
-- Every filter, tab and dropdown is work handed to the reader. If someone always picks the same setting, build the page with that setting. Interactivity belongs in an explorer.
-- Put it where they already look: email, chat, a shared sheet, a phone. A login or a slow load can be enough to stop people using it.
+## Keep it in view
 
-## Keep it small
-
-- Start from what the reader has to keep track of, not from the fields available. If nobody would act differently when a number changed, leave it out.
-- Put the most important thing first and make it the biggest. A grid of equal boxes leaves the choosing to the reader.
-- Keep everything in the same place and format from one day or edition to the next, so that a regular reader knows where to look.
-- Don't add a cut because it explained the last problem. The next problem may have another cause, and the cut will stay for ever. Do that analysis separately.
-- Drop what has stopped being useful, and shut down dashboards that have been replaced.
+A number behind a dropdown, tab or hover is missing for whoever doesn't click. Show the alternatives together where they fit: all the regions, or the day, week and year. Use a filter when the list is too long to show, such as every store or product. Then start it on a useful setting, say what is selected, and keep the overall numbers in view.
 
 ## Say what is happening
 
 - Give each number something to be read against: a target, an earlier period, its usual range.
-- Make the unusual stand out, and don't draw attention to ordinary movement. A page that looks the same every day hides the day that is different. "Nothing unusual" is a useful thing to report.
+- Make the unusual stand out from everything else on the page, and don't draw attention to ordinary movement. With this many metrics, a line at the top naming the unusual ones helps. It adds to the full set and doesn't replace it.
 - Show how recent the data is, and make late or missing data obvious.
-- A breakdown shows where a number moved. It doesn't show why. Give a reason only when someone has looked into it, and mark a guess as a guess.
-- Recommendations belong in a briefing, or beside an alert whose response is already agreed. Don't generate advice or an estimate of impact to fill a space.
+- A breakdown shows where a number moved. It doesn't show why. Give a reason only when someone has looked into it.
+- A dashboard reports. Don't generate advice or an estimate of impact to fill a space.
 
-## Look at it as the reader
+## If it is for the public
 
-Open the real page on the device they will use. Look for five seconds, then say what is happening and whether anything is unusual. If you can't, or had to click to find out, fix that first. Then take out whatever you didn't use.
+A company dashboard has known users with known questions, and they can act on the answers. The public are strangers. You can't predict what they will ask, and usually all they can do with a number is take it further: look up their own city, write a story, build something. So the page is also a way into the data.
 
-When reviewing, say what kind of page it is and what kind its reader needs. List the problems with the misleading ones first, and say what already works. Leave faults inside a single chart to the chart skills, unless they mislead about the page as a whole.
+- Offer the full data behind the page as one clean file, with codes turned into words and columns explained. A download of only what is on the screen isn't enough.
+- Let people look up their own case, whether a place, a person or a topic, by the words they would use. Here search and filters are part of the job. They come on top of what is already in view.
+- Give every view and every item its own link, so that whoever receives it sees the same thing. Keep old links working.
+- Lead people in with something they recognise. A national total means little until they can see their own place in it, or compare it with something.
+- Say where the data came from, how each number was worked out and when it was last updated. Decide who will keep it running after the launch.
+
+## Look at it as the readers
+
+Open the real page on the devices they will use, and check that it loads quickly.
+
+1. Go through the list of what had to be there, and find each item on the page.
+2. Take a few different readers, and look for what each came for. If it takes more than a few seconds, fix the grouping or the order.
+3. Look at the whole page for five seconds, and say what is unusual. If you can't, fix the emphasis.
+4. For a public page, look up one case of your own, send yourself the link, and open the data file.
+
+When reviewing, list the problems with the misleading ones first, and say what already works. Fix crowding by rearranging, not by recommending fewer metrics. Leave faults inside a single chart to the chart skills, unless they mislead about the page as a whole.

@@ -1,5 +1,20 @@
 # Devlog
 
+## 2026-12-28 - dashboard-design, every metric stays
+
+- "when there is way too much information and way too many possible users, dashboard is still a useful
+  format... this skill is more about - once we know we want a dashboard, how we should design it", and
+  "ALL info needs to be present... different users have different requirements from it".
+- Took out the choice between dashboard, report, briefing and analysis, one page per kind of reader, and
+  the advice to leave metrics out. The skill now lists everything the page has to hold, and checks the
+  finished page against that list. Crowding is fixed by arrangement.
+- The earlier public examples had dropped most of the original metrics. The grid monitor was redrawn with
+  all of them.
+- Added public dashboards from Aman Bhargava's VizChitra 2026 talk, "Dashboards of our Discontent", read
+  from its automatic captions: the public are strangers with unpredictable questions, so give them the
+  data file, lookup and links. His argument that a dashboard is often the wrong thing for the public is
+  left out, because the skill starts after that decision.
+
 ## 2026-12-28 - dashboard-design, rewritten from Karthik's own writing
 
 - "make sure it's not overfitted... look through [the archives] for what i've said about this and

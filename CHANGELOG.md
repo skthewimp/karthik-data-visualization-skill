@@ -4,9 +4,11 @@
 
 ### New skill: dashboard-design
 
-- Asks first whether the reader needs a live dashboard, a dated report, a briefing or an analysis.
-- A dashboard reports what is happening, for one kind of reader, with few filters and the unusual
-  made to stand out. Reasons and recommendations go in a briefing.
+- For designing the page once a dashboard has been decided on. Different users need different
+  metrics, so all of them stay, grouped so that each user finds theirs.
+- A dashboard reports what is happening, with little behind clicks and the unusual made to
+  stand out.
+- Public dashboards also offer the full data file, lookup of one's own case, and a link for every view.
 - `dataviz-orchestrator` hands dashboard planning to it.
 
 ### New skill: model-diagnosis
