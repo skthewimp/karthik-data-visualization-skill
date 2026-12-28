@@ -7,7 +7,7 @@
 - For designing the page once a dashboard has been decided on. Different users need different
   metrics, so all of them stay, grouped so that each user finds theirs.
 - A dashboard reports what is happening, with little behind clicks and the unusual made to
-  stand out.
+  stand out. Rows of numbers get conditional formatting from `karthik-table-style`.
 - Public dashboards also offer the full data file, lookup of one's own case, and a link for every view.
 - `dataviz-orchestrator` hands dashboard planning to it.
 

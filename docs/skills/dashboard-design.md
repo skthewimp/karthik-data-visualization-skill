@@ -14,7 +14,7 @@ Review this dashboard. Is it a data puke?
 
 People come to the same dashboard for different things, so everything they need has to be there. A report can show five metrics out of twenty. If a dashboard does that, somebody else's metric has gone missing.
 
-So the skill starts by listing every metric, breakdown and time period the page has to hold, and checks the finished page against that list. In between it is mostly arrangement: group by subject, show similar metrics the same way, keep things in the same place, and don't hide numbers behind dropdowns when they can be shown together. Every number has something to be read against, and the unusual ones stand out.
+So the skill starts by listing every metric, breakdown and time period the page has to hold, and checks the finished page against that list. In between it is mostly arrangement: group by subject, show similar metrics the same way, keep things in the same place, and don't hide numbers behind dropdowns when they can be shown together. Every number has something to be read against, and the unusual ones stand out. Rows of numbers get conditional formatting from `karthik-table-style`.
 
 A public dashboard gets a few more things: the full data as a clean file, a way to look up your own city or topic, and a link for every view.
 

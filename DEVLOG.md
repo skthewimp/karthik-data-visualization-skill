@@ -1,5 +1,12 @@
 # Devlog
 
+## 2026-12-28 - dashboard-design, conditional formatting
+
+- "while tables look good they don't have conditional formatting that can significantly enhance them", on a
+  redrawn sales dashboard. `karthik-table-style` already asks for it by default. The dashboard skill only
+  named that skill in its scope note, so its rows of metrics were never treated as a table.
+- Added one rule pointing there, instead of repeating the table rules.
+
 ## 2026-12-28 - dashboard-design, every metric stays
 
 - "when there is way too much information and way too many possible users, dashboard is still a useful

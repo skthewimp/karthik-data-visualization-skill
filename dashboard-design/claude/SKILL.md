@@ -38,6 +38,7 @@ A number behind a dropdown, tab or hover is missing for whoever doesn't click. S
 
 - Give each number something to be read against: a target, an earlier period, its usual range.
 - Make the unusual stand out from everything else on the page, and don't draw attention to ordinary movement. With this many metrics, a line at the top naming the unusual ones helps. It adds to the full set and doesn't replace it.
+- Rows of numbers are a table, so format them with `karthik-table-style`, including its conditional formatting. Bars or shades let the reader see the highs, lows and patterns without reading every cell. Decide what each cell is compared with, and keep totals off the scale used for their parts.
 - Show how recent the data is, and make late or missing data obvious.
 - A breakdown shows where a number moved. It doesn't show why. Give a reason only when someone has looked into it.
 - A dashboard reports. Don't generate advice or an estimate of impact to fill a space.
