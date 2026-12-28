@@ -11,6 +11,9 @@
 - A second round of the same feedback proposed eight headings. Most were already in. Added the decision, limits and
   timing in the data, a first model you can defend, testing an explanation, the assumptions an answer hangs on, and
   what generalises. Not laid out as eight steps, since the first round asked for no workflow.
+- Third round: three sentences were too sure of themselves (a failed fix proves the reason wrong, no pattern found
+  means none exists, a variable must move the outcome). Softened. Leave the skill alone now until it has been used
+  on different problems. The test problems lean towards finding planted causes and should be broadened then.
 - Not run on the test problems. The results in the entry below are for the earlier wording. The
   fixed order and the notes file were what got Haiku to read cases when choosing between models, so that is
   the thing to watch.

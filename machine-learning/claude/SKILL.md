@@ -30,11 +30,11 @@ Rows are often not separate pieces of evidence. The same customer, day or shop r
 
 ## Building the model
 
-A variable should stand for something that could plausibly move the outcome. Ask what someone who knows the business would look at, then construct that: a rate and not a count when exposure differs, a change when the level is history, a gap from what is usual for that shop, a mismatch between two fields.
+A variable should stand for something, and you should be able to say why it would tell you about the outcome. It needn't cause it: a good signal is enough to predict with, but not to say what would happen if you changed it. Ask what someone who knows the business would look at, then construct that: a rate and not a count when exposure differs, a change when the level is history, a gap from what is usual for that shop, a mismatch between two fields.
 
 Think about how variables act together. Do they add up, multiply, or matter only when something else is true? Does the effect level off? Putting in a consequence can wipe out the effect you're after. Putting in something recorded after the outcome, or worked out from it, gives a wonderful fit that means nothing.
 
-Your first model should be one you can defend: say how each input ought to move the outcome before you fit it, and let the simplest form that says this win. Where some groups have little data, let them borrow from the rest. A flexible algorithm can find shapes you didn't think of, but it can't tell you that a variable is badly defined.
+Your first model should be one you can defend: say how each input ought to relate to the outcome before you fit it, and let the simplest form that says this win. Where some groups have little data, let them borrow from the rest. A flexible algorithm can find shapes you didn't think of, but it can't tell you that a variable is badly defined.
 
 ## Read the cases
 
@@ -60,7 +60,7 @@ Coefficients, importances and contributions describe the model and not the world
 
 Change one thing at a time, for a reason, leave the rest as it was, and say which cases it ought to affect.
 
-Then compare old and new on the same cases. Which got better, which got worse, and are they the ones you expected? Regressions deserve as much reading as improvements: they show what the old model had right. A small overall gain can hide a swap of cheap mistakes for expensive ones. If the score rose and the cases you were fixing are still wrong, your reason was wrong.
+Then compare old and new on the same cases. Which got better, which got worse, and are they the ones you expected? Regressions deserve as much reading as improvements: they show what the old model had right. A small overall gain can hide a swap of cheap mistakes for expensive ones. If the score rose and the cases you were fixing are still wrong, something else moved it. Your reason may be wrong, or only part of the story, or the change may not have done what you meant.
 
 Tuning is fine for a model you already understand.
 
@@ -70,4 +70,4 @@ Two models with the same score can be wrong about different things. Read where t
 
 Be clear how far the findings travel. These customers, these months and these prices may be all you can speak for. The evidence should match the claim: an adjustment within this data needs less than a forecast for next year or a new city, and saying what would happen if you changed something needs more than either.
 
-A score is a summary of cases, so use one that reflects those costs and never let it stand alone. Say what the model is estimating, what drives it, what kinds of case it gets wrong, and where it shouldn't be used. If what remains has no pattern you can explain, say that better answers need information you don't have.
+A score is a summary of cases, so use one that reflects those costs and never let it stand alone. Say what the model is estimating, what drives it, what kinds of case it gets wrong, and where it shouldn't be used. If you can't find a pattern in what remains, say where you looked. That isn't proof there is none, though it may be that better answers need information you don't have.
