@@ -1,5 +1,20 @@
 # Devlog
 
+## 2026-12-28 - dashboard-design
+
+- "look at this old classic blogpost about how dashboards become 'datapukes'... maybe make a document /
+  set of guidelines so that we don't end up making a datapuke out of this as well? maybe this can become
+  a dashboarding skill".
+- A new skill because the others work one chart at a time. `dataviz-critique` had one line on dashboards
+  without interpretation or priority. Main source: Avinash Kaushik's 2014 post on strategic and tactical
+  dashboards.
+- Changed from the post: lookup tools and monitors are kinds of page in their own right, public pages
+  may have no owner or business impact, and an impact figure needs data that can support it.
+- Added from reviewing a public survey dashboard: check noise wherever a comparison appears, lead a
+  filtered view with what is different, hold back very small groups. Thought through against two unlike cases on
+  paper, a weekly sales page for a business head and a live operations monitor. The monitor is why the
+  kinds of page include one and why missing and late data are mentioned. No model runs.
+
 ## 2026-12-11 - model-diagnosis
 
 - "the way most people do this (and hence most LLMs do this) is to just look at averages of

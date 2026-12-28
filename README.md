@@ -45,6 +45,7 @@ chart image -> fix: critique + selector -> data-visualization -> inspect -> your
 - [`dataviz-critique`](docs/skills/dataviz-critique.md) - chart critique and redesign pressure.
 
 **Choosing and checking**
+- [`dashboard-design`](docs/skills/dashboard-design.md) - what goes on a dashboard, in what order, and what it tells the reader to do.
 - [`dataviz-selector`](docs/skills/dataviz-selector.md) - which form fits the claim, including when a table beats a chart.
 - [`dataviz-eval`](docs/skills/dataviz-eval.md) - send/revise verdict on a rendered chart, with every problem ranked. Only when you ask for one.
 
@@ -72,7 +73,7 @@ chart image -> fix: critique + selector -> data-visualization -> inspect -> your
 
 ```text
 .
-├── <skill>/{codex,claude}/SKILL.md   # 20 skills, one folder each, a SKILL.md per client
+├── <skill>/{codex,claude}/SKILL.md   # 21 skills, one folder each, a SKILL.md per client
 ├── dataviz_mcp/                      # Optional local stdio MCP: colour, precision
 ├── docs/                             # Human docs, one page per skill
 ├── sync-skills.py                    # Install Codex or Claude skill surfaces

@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+### New skill: dashboard-design
+
+- Dashboards now start from the reader and what they can do. Every element has to earn its place, the
+  words say what the numbers mean and what to do, and a gap that could be noise is labelled wherever
+  it appears.
+- `dataviz-orchestrator` hands dashboard planning to it.
+
 ### New skill: model-diagnosis
 
 - "Which model is better?" and "how do I improve this model?" now start from the errors

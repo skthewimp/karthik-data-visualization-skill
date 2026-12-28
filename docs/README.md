@@ -5,6 +5,7 @@ Human-facing documentation for the public data visualization skills. Start here 
 ## Skill docs
 
 - [`skills/dataviz-selector.md`](skills/dataviz-selector.md) - how to use the chart-selection skill
+- [`skills/dashboard-design.md`](skills/dashboard-design.md) - how to plan or review a dashboard so it isn't a data puke
 - [`skills/karthik-data-visualization.md`](skills/karthik-data-visualization.md) - how to use the chart-styling skill
 - [`skills/karthik-powerpoint-style.md`](skills/karthik-powerpoint-style.md) - how to use the presentation-slide style skill
 - [`skills/dataviz-critique.md`](skills/dataviz-critique.md) - how to critique and redesign existing visuals

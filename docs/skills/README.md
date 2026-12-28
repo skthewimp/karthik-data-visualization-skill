@@ -4,6 +4,7 @@ Human-facing guides for the public skills.
 
 - [`dataviz-eval.md`](dataviz-eval.md) - explains the send/revise verdict, what it checks, and the preferences it judges against.
 - [`dataviz-selector.md`](dataviz-selector.md) - explains when to use the chart-selection skill and what output to expect.
+- [`dashboard-design.md`](dashboard-design.md) - explains the dashboard skill: who the page is for, what goes on it, and what the words say.
 - [`karthik-data-visualization.md`](karthik-data-visualization.md) - explains Karthik's chart style and review principles.
 - [`karthik-powerpoint-style.md`](karthik-powerpoint-style.md) - explains Karthik's slide and deck style for analytical presentations.
 - [`dataviz-critique.md`](dataviz-critique.md) - explains the chart critique skill and its trifecta-based review workflow.
