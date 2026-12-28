@@ -13,28 +13,28 @@ This is for data where a row is something a person can look up and explain: an o
 
 ## What are we estimating?
 
-The column you've been given may not be the thing you want to know. Sales aren't demand when the shelf was empty. Say what the quantity is, for what unit, over what period and compared with what. If the target is only a stand-in, say how it can mislead.
+The column you've been given may not be the thing you want to know. Sales aren't demand when the shelf was empty. Say what the quantity is, for what unit and period, and what someone will decide with it. If the target is only a stand-in, say how it can mislead.
 
 Know what the model is for, because it changes what counts as good:
 
 - A descriptive model explains or adjusts the data in hand. Use the whole relevant dataset, and context from the same time if it helps to explain. What matters is whether the estimates mean what you say they mean and what the residuals still hold. An association in it isn't a cause.
 - A predictive model will meet cases it hasn't seen. Use only what will be known at that moment, and judge it on cases that played no part in building it, set apart the way the future will be.
 
-Don't put a descriptive model through a prediction contest, or offer a good fit as proof that something will predict.
+Don't put a descriptive model through a prediction contest.
 
 ## How did each row get here?
 
-Someone or something produced every record. Who gets into the data and who never does? Which values were measured, typed in, filled by default or worked out from others? Did an earlier decision, perhaps by an older model, shape what we see?
+Someone or something produced every record. Who gets into the data and who never does? Which values were measured, typed in, filled by default or worked out from others? What limited the value: a capacity, a budget, a rule, an earlier decision? When did each field become known?
 
 Rows are often not separate pieces of evidence. The same customer, day or shop repeated many times is less information than it looks. And a blank, a zero and "didn't happen" are different things.
 
-## Building variables
+## Building the model
 
 A variable should stand for something that could plausibly move the outcome. Ask what someone who knows the business would look at, then construct that: a rate and not a count when exposure differs, a change when the level is history, a gap from what is usual for that shop, a mismatch between two fields.
 
 Think about how variables act together. Do they add up, multiply, or matter only when something else is true? Does the effect level off? Putting in a consequence can wipe out the effect you're after. Putting in something recorded after the outcome, or worked out from it, gives a wonderful fit that means nothing.
 
-Choose the form that matches this, and let the simplest one that does the job win. Where some groups have little data, let them borrow from the rest. A flexible algorithm can find shapes you didn't think of, but it can't tell you that a variable is badly defined.
+Your first model should be one you can defend: say how each input ought to move the outcome before you fit it, and let the simplest form that says this win. Where some groups have little data, let them borrow from the rest. A flexible algorithm can find shapes you didn't think of, but it can't tell you that a variable is badly defined.
 
 ## Read the cases
 
@@ -42,26 +42,32 @@ A case shows you what you hadn't thought to look for. So look at individual case
 
 Open what the model gets wrong, in both directions, and read each case whole: every field, the text, the log, the rows around it, a similar case that went right. Would someone who works there find the record believable? Is the model wrong, or the recorded outcome? Look at some it gets right too, since it can be right for a bad reason. Read enough that reasons start to repeat, and keep track of which cases led you to which idea, so that someone else can check.
 
-Then generalise. What kind of case is this? How common is it across all the data, and is the model wrong on most of them? An idea from a few cases is a guess until something else it implies turns out to be true.
+Then generalise. What kind of case is this? How common is it across all the data, and is the model wrong on most of them?
 
 The remedy follows from the reason. The model may lack a variable or have the wrong shape. The record or the outcome may be wrong. It may be a different population that needs its own model. Or nobody could have known. "Noise" is a conclusion you reach after looking.
 
+## Is that really the reason?
+
+An idea from a few cases is a guess, and a good story makes it feel like more. If it's true, what else should you see? Look for that, in cases that didn't give you the idea. Look harder for the case that should follow the story and doesn't. And ask what else could produce the same pattern, then find cases where the two explanations disagree.
+
 ## Why does it say that?
 
-Take a particular answer and trace it. Which inputs pushed it up or down, and against what baseline? Change one input and see if the answer moves the way it should. Compare two cases that look alike and got different answers.
+Take a particular answer and rebuild it from its inputs. What pushed it up or down, and against what baseline? Change one input and see if the answer moves the way it should. Then do the same with the assumptions behind it: a cutoff, a filter, a default, a weight, how far thin groups are pulled to the average. Find the one or two the answer hangs on, and say so.
 
 Coefficients, importances and contributions describe the model and not the world. When variables overlap they share or trade credit, and a sign can flip because of what else is in there. If you can't explain an answer to someone in the business, find out why before you trust it.
 
 ## Changing it
 
-Change one thing at a time, for a reason, and say which cases it ought to affect.
+Change one thing at a time, for a reason, leave the rest as it was, and say which cases it ought to affect.
 
 Then compare old and new on the same cases. Which got better, which got worse, and are they the ones you expected? Regressions deserve as much reading as improvements: they show what the old model had right. A small overall gain can hide a swap of cheap mistakes for expensive ones. If the score rose and the cases you were fixing are still wrong, your reason was wrong.
 
-Tuning is fine for a model you already understand. It doesn't replace understanding one.
+Tuning is fine for a model you already understand.
 
 ## Choosing and trusting
 
-Two models with the same score can be wrong about different things. Read where they disagree. Then go by what the mistakes cost: which direction hurts more, which cases carry the money, whether a rare huge miss is worse than many small ones. You may want different models for different cases.
+Two models with the same score can be wrong about different things. Read where they disagree. Then go by what the mistakes cost: which direction hurts more, which cases carry the money, whether a rare huge miss is worse than many small ones.
 
-A score is a summary of cases, so use one that reflects those costs and never let it stand alone. Say what the model is estimating, what drives it, what kinds of case it gets wrong, and where it shouldn't be used. If what remains has no pattern you can explain, say that better answers need information you don't have, and what that might be.
+Be clear how far the findings travel. These customers, these months and these prices may be all you can speak for. The evidence should match the claim: an adjustment within this data needs less than a forecast for next year or a new city, and saying what would happen if you changed something needs more than either.
+
+A score is a summary of cases, so use one that reflects those costs and never let it stand alone. Say what the model is estimating, what drives it, what kinds of case it gets wrong, and where it shouldn't be used. If what remains has no pattern you can explain, say that better answers need information you don't have.
