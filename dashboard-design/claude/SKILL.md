@@ -25,10 +25,48 @@ This skill is about the page: what is on it, how it is arranged and what it draw
 
 - Group metrics by subject, in the terms the readers use. Put things that are read together next to each other.
 - Show similar metrics the same way: same layout, same time periods, same order. A reader who has understood one has then understood them all, and many more fit.
-- Put what most readers want first, and give it more room. Everything else stays visible, only quieter.
+- Put what most readers want first. Everything else stays visible, only quieter.
 - Take space from decoration, repeated legends and empty boxes before taking it from the metrics.
 - Keep everything in the same place from one day to the next, so that a regular reader knows where to look.
 - If it can't all fit legibly on one page, split it by subject. Keep every headline number on the first page, with the detail behind it.
+
+## Choose what leads
+
+If everything on the page is the same size, it is dull and nobody knows where to look. Give one thing the lead: a large chart, usually with one very large number. Every other metric stays, below it or beside it.
+
+Choose something that:
+
+- most of the readers want, whatever else they came for;
+- helps explain the rest of the page, such as the whole that the other numbers are parts of;
+- changes often enough to be worth looking at again;
+- has a shape of its own. Draw it in the form that suits the subject, so that this page couldn't be mistaken for another one.
+
+If the readers share no single metric, lead with an overview of the whole. If the page exists to catch faults, lead with what is wrong now, and keep the rest plain.
+
+Don't give the lead to whatever is unusual today. The lead is the same chart in the same place every day. What changes is its headline, which says what the data shows now ("Orders are 12% behind last week", not "Orders overview"). Build that sentence from the data at each refresh, and check that it still reads properly when the number falls, is zero or is missing.
+
+## Make the sizes clearly different
+
+- Use three or four levels: the lead, a few supporting numbers, the full set, and the notes. Things on the same level get the same size.
+- Make each step obvious. As a start, give the lead a quarter to a third of the page, set its number at three times the supporting ones or more, and set those at about twice the size of the full set. Near-equal sizes look like a mistake.
+- Size follows how many readers need something, not how big its value is or how good the news is.
+- Don't print the same number twice near the top. If the headline has it, make it large there.
+- Make room by lengthening the page or tightening the lead, not by shrinking the full set until it is hard to read. The lead number and its headline should be visible without scrolling.
+- Leave more space between levels than within them.
+
+## Follow the brand, if there is one
+
+Look for a brand or style guide before choosing any colour or font: in the request, the project, an installed brand skill, or the organisation's existing pages. If there is one, its colours, fonts, logo rules and spacing win over the defaults in this skill and in the chart skills.
+
+- The brand decides how the page looks. It doesn't decide which metrics are there, what leads, or which sizes are bigger.
+- Use the brand's own chart colours if it has them. If it has only a few colours, use its main one for the lead and tints or neutrals for the rest. `dataviz-color` assigns the colours within each chart.
+- Keep the colours for better, worse and unusual separate from the brand's main colour, so that a logo colour doesn't look like an alarm. Use the brand's own status colours if it has them.
+- If a brand colour can't be read as text or a thin line, use a darker shade that the guide allows, or keep it for large areas and set the text in a dark neutral. Say where you had to do this.
+- If the brand font isn't available, use the substitute the guide names, and say so.
+
+Without a guide, choose a small palette and one typeface to suit the subject, and use them the same way across the page. A thing that has a colour in the lead chart keeps it everywhere else.
+
+Don't add interest with gauges, icons, 3D, decorative gradients or animation. People open a dashboard again and again, and those wear out quickly.
 
 ## Keep it in view
 
@@ -95,6 +133,8 @@ Open the real page on the devices they will use, and check that it loads quickly
 1. Go through the list of what had to be there, and find each item on the page.
 2. Take a few different readers, and look for what each came for. If it takes more than a few seconds, fix the grouping or the order.
 3. Look at the whole page for five seconds, and say what is unusual. If you can't, fix the emphasis.
-4. For a public page, look up one case of your own, send yourself the link, and open the data file.
+4. Shrink the page to a thumbnail. You should be able to tell what it is about and where to look first. If it could be any dashboard, work on the lead and the sizes.
+5. If there is a brand guide, check the colours and fonts against it.
+6. For a public page, look up one case of your own, send yourself the link, and open the data file.
 
 When reviewing, list the problems with the misleading ones first, and say what already works. Fix crowding by rearranging, not by recommending fewer metrics. Leave faults inside a single chart to the chart skills, unless they mislead about the page as a whole.

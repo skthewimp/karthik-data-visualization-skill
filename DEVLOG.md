@@ -1,5 +1,15 @@
 # Devlog
 
+## 2026-12-28 - dashboard-design, what leads the page
+
+- "how do we make sure it's not too boring?", then "things like what to hero, relative sizes, etc. needs to
+  be put in. and if there is a brand style guide etc. colours and fonts need to defer to that".
+- Tried on one redrawn dashboard first: a large chart on top, all the rows kept below. The first version
+  printed the lead number in the headline and again beside the chart, hence the rule against repeating it.
+- The lead is fixed and its headline changes, because regular readers need things to stay where they are.
+- The size ratios are starting points from that one page, not tested on others. The brand rules haven't been
+  tried on a real style guide.
+
 ## 2026-12-28 - dashboard-design, formatting and maps
 
 - "apply it everywhere and update the skill based on this. other things we need to have - when do we keep
