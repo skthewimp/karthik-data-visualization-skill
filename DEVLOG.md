@@ -1,5 +1,18 @@
 # Devlog
 
+## 2026-12-28 - dashboard-design, rewritten from Karthik's own writing
+
+- "make sure it's not overfitted... look through [the archives] for what i've said about this and
+  compare and make sure they're fully consistent with what i preach".
+- The first version followed Kaushik in asking every page for meaning, action and impact. Karthik's
+  position since 2019 is that dashboards are reporting tools, that anything not live can be a report,
+  and that self-service and one-size-fits-all pages cause the bloat. The skill now says that.
+- Removed the rules that came from the survey dashboard review: small groups, fixed cards, generated
+  titles, repeated tiles, the public-page exception. Also the impact estimate.
+- Tried on two unlike public pages, a live electricity grid monitor and a weekly public health
+  dashboard. They came out as different kinds of page, one live and one a dated report. No runs with
+  weaker models, and no company dashboard tried.
+
 ## 2026-12-28 - dashboard-design
 
 - "look at this old classic blogpost about how dashboards become 'datapukes'... maybe make a document /

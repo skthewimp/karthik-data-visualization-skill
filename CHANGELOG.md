@@ -4,9 +4,9 @@
 
 ### New skill: dashboard-design
 
-- Dashboards now start from the reader and what they can do. Every element has to earn its place, the
-  words say what the numbers mean and what to do, and a gap that could be noise is labelled wherever
-  it appears.
+- Asks first whether the reader needs a live dashboard, a dated report, a briefing or an analysis.
+- A dashboard reports what is happening, for one kind of reader, with few filters and the unusual
+  made to stand out. Reasons and recommendations go in a briefing.
 - `dataviz-orchestrator` hands dashboard planning to it.
 
 ### New skill: model-diagnosis

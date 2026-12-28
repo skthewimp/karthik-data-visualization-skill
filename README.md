@@ -45,7 +45,7 @@ chart image -> fix: critique + selector -> data-visualization -> inspect -> your
 - [`dataviz-critique`](docs/skills/dataviz-critique.md) - chart critique and redesign pressure.
 
 **Choosing and checking**
-- [`dashboard-design`](docs/skills/dashboard-design.md) - what goes on a dashboard, in what order, and what it tells the reader to do.
+- [`dashboard-design`](docs/skills/dashboard-design.md) - whether it should be a dashboard, for whom, and what to leave out.
 - [`dataviz-selector`](docs/skills/dataviz-selector.md) - which form fits the claim, including when a table beats a chart.
 - [`dataviz-eval`](docs/skills/dataviz-eval.md) - send/revise verdict on a rendered chart, with every problem ranked. Only when you ask for one.
 

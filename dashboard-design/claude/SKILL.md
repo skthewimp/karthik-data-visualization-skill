@@ -1,62 +1,53 @@
 ---
 name: dashboard-design
-description: Plan, build or review a dashboard so it says what the numbers mean and what to do, not a data puke. Use for dashboards, KPI pages, scorecards, monitors, survey explorers.
+description: "Plan, build or review a dashboard or recurring report: whether it should be one, for whom, what to leave out, and how to show what is unusual. Use for dashboards, KPI pages, scorecards, monitors."
 ---
 
 # Dashboard Design
 
-Use when planning, building, extending or reviewing a page that shows several numbers or charts together. The usual failure is a data puke (Avinash Kaushik's term): a page of numbers handed to someone who then has to work out what they mean. Better styling doesn't fix it.
+Use when planning, building, extending or reviewing a page that shows several numbers or charts together.
 
-Own what the page is for, what goes on it, in what order, and what the words say. `dataviz-selector` chooses each chart's form, `karthik-data-visualization` styles it, `karthik-table-style` handles tables.
+A dashboard reports. It shows the same few things in the same format, again and again, so that someone who knows the business can see at a glance what is happening. It isn't an analysis tool. Most bad dashboards come from asking one to be both, or from making one page serve everybody. What results is a data puke (Avinash Kaushik's term): plenty of numbers, and the reader has to find what matters.
 
-## Decide what it is
+This skill is about the page: whether it should exist, who it is for, what goes on it, how it is arranged and what it draws attention to. It doesn't decide how any single chart looks. `dataviz-selector` chooses each chart's form, `karthik-data-visualization` styles it, `dataviz-critique` reviews it, and `karthik-table-style` handles tables.
 
-Name the reader, what they can decide or do, and how often they will look. "Management" or "users" isn't a reader. Then pick the kind of page:
+## Check that it should be a dashboard
 
-| Kind | Reader | What it owes them |
-|---|---|---|
-| Briefing | Can act, won't analyse | What happened, why, what to do, what it's worth. As many words as numbers |
-| Working dashboard | Runs an area, some time to look | Performance against target, what moved and why, first recommendations |
-| Lookup tool | Wants to dig for themselves | Fast answers, honest comparisons, no pretence that it draws conclusions |
-| Monitor | Watching in order to step in | What is outside its normal range now, and what to do about it |
+Name the reader, what they do with the numbers, and how often those numbers change. Then choose:
 
-One product can have more than one kind, on separate pages. Trouble starts when a lookup tool is given to someone who needed a briefing. If the reader's question has one answer, write a paragraph and a chart instead.
+| The reader needs to | Make |
+|---|---|
+| Watch something as it happens, and step in | A live dashboard |
+| Follow the same numbers every day, week or month | A dated report, sent at that frequency and kept. Each edition adds to the last one instead of overwriting it |
+| Be told what happened and what to do about it | A briefing: an analyst's findings in words, with the charts that support them |
+| Find out why, or ask questions of their own | An analysis, or an explorer for someone with the time and context to use it |
 
-## Decide what goes on it
+The same page can't do all four. Senior people mostly want the briefing, and giving them an explorer leaves them with the analyst's job. If what was asked for is the wrong one of these, say so before building.
 
-- Start from the reader's questions and decisions, not the fields available. For each element, say who would do what differently if the number changed. If nobody would, cut it or move it down a layer.
-- Lead with the few measures that say whether things are going well. Cover the whole chain the reader is responsible for, from what goes in to what comes out, so that a gain in one place can't hide a loss in another.
-- Give every headline number a comparison: a target, an earlier period, a peer or a benchmark. If there isn't one, say so.
-- Show each fact once. A tile repeating a number from the chart below it is taking the best space on the page.
-- Order by importance to the reader. Equal boxes in a grid say that everything matters equally.
+## Make it for one kind of reader
 
-## Write the words
+- Give different readers different pages, built on the same metric definitions so that their numbers agree.
+- Every filter, tab and dropdown is work handed to the reader. If someone always picks the same setting, build the page with that setting. Interactivity belongs in an explorer.
+- Put it where they already look: email, chat, a shared sheet, a phone. A login or a slow load can be enough to stop people using it.
 
-- **What it means.** The chart already shows that sales fell 4%. Say what was behind it, or that you don't know. Mark a guess as a guess.
-- **What to do.** Specific and numbered, most important first. Name an owner where the organisation has one.
-- **What it's worth.** Estimate the result of acting, with the assumption beside it. Data that shows the size of a problem doesn't show the effect of a fix. Where only the first is known, give that and say so. Never invent a figure to fill the slot.
+## Keep it small
 
-For a public or reference page there may be no owner and no business impact. The action is then what each kind of reader could use the result for.
+- Start from what the reader has to keep track of, not from the fields available. If nobody would act differently when a number changed, leave it out.
+- Put the most important thing first and make it the biggest. A grid of equal boxes leaves the choosing to the reader.
+- Keep everything in the same place and format from one day or edition to the next, so that a regular reader knows where to look.
+- Don't add a cut because it explained the last problem. The next problem may have another cause, and the cut will stay for ever. Do that analysis separately.
+- Drop what has stopped being useful, and shut down dashboards that have been replaced.
 
-Text generated by code has to pass the same test. A template that puts the highest and lowest values into a sentence is reading out the chart.
+## Say what is happening
 
-## Filters and changing data
-
-- The default view should already answer the main question. Filters are for the next one.
-- When someone picks a group, show first how it differs from the comparison. The same fixed cards for every group leave that work to the reader.
-- Judge whether a gap is bigger than noise the same way everywhere a comparison appears, including tiles and generated titles. Say in plain words when it isn't, next to the numbers.
-- Hold back numbers for groups too small to support them. A warning beside a very large number loses.
-- "Nothing unusual here" is a useful result. Design for it, and for missing and late data.
-- Show when the data was last updated if it changes.
+- Give each number something to be read against: a target, an earlier period, its usual range.
+- Make the unusual stand out, and don't draw attention to ordinary movement. A page that looks the same every day hides the day that is different. "Nothing unusual" is a useful thing to report.
+- Show how recent the data is, and make late or missing data obvious.
+- A breakdown shows where a number moved. It doesn't show why. Give a reason only when someone has looked into it, and mark a guess as a guess.
+- Recommendations belong in a briefing, or beside an alert whose response is already agreed. Don't generate advice or an estimate of impact to fill a space.
 
 ## Look at it as the reader
 
-Open the real page at the size it will be used.
+Open the real page on the device they will use. Look for five seconds, then say what is happening and whether anything is unusual. If you can't, or had to click to find out, fix that first. Then take out whatever you didn't use.
 
-1. Read only the titles. Do they tell the reader what is going on, and is each one true?
-2. Look for five seconds. Is what you noticed the most important thing? Does the strongest colour sit on the number in the title?
-3. Try the comparison the reader is most likely to make, a group with nothing unusual about it, and the smallest group on offer.
-4. Ask what the reader would do next. If the answer is "ask an analyst", either write the missing words or call it a lookup tool.
-5. Take something out. If nobody would miss it, leave it out.
-
-When reviewing, say which kind of page it is and which kind its reader needs, then list the problems in order of harm: misleading first, then missing meaning or action, then clutter. Give the view or numbers that show each one, and say what already works.
+When reviewing, say what kind of page it is and what kind its reader needs. List the problems with the misleading ones first, and say what already works. Leave faults inside a single chart to the chart skills, unless they mislead about the page as a whole.

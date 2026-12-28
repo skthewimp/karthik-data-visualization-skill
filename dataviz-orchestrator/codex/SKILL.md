@@ -24,7 +24,7 @@ Record the dataset or existing artifact, question or purpose, audience, medium, 
 - Define an operational question and evidence contract: `karthik-analysis-planner`.
 - Choose between models or improve one: `model-diagnosis`.
 - Inspect and transform data: `karthik-data-cleaning`.
-- Decide what goes on a dashboard and what its words say: `dashboard-design`.
+- Decide whether something should be a dashboard, and what goes on it: `dashboard-design`.
 - Choose a visual form: `dataviz-selector`.
 - Implement style, labels, layout, and export: `karthik-data-visualization`.
 - Choose and place on-chart annotations: `chart-annotations`.
