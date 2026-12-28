@@ -1,5 +1,17 @@
 # Devlog
 
+## 2026-12-28 - dashboard-design, formatting and maps
+
+- "apply it everywhere and update the skill based on this. other things we need to have - when do we keep
+  geographical stuff versus put in table / graph".
+- Formatting rules came from doing it on five redrawn dashboards: neutral colour where neither direction is
+  good, a separate mark for the unusual once cells are shaded, no shade where a range is already drawn.
+- Map rules follow Karthik's own posts since 2014: no map unless the data has a geographical pattern (2016),
+  maps are for geographical trends and outliers (2018), area misleads when density varies (2018), a scatter
+  and not two maps for a relationship (2023, 2024), continuous scales and not arbitrary bands (2026).
+- The shuffle test was tried on the sample sales data. Neighbouring states' profit ratios were no more alike
+  than shuffled ones, so that dashboard's city map became a table.
+
 ## 2026-12-28 - dashboard-design, conditional formatting
 
 - "while tables look good they don't have conditional formatting that can significantly enhance them", on a

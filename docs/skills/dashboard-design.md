@@ -6,6 +6,7 @@ Use `dashboard-design` once you know you want a dashboard. It covers what goes o
 
 ```text
 Design a dashboard for these 20 sales metrics.
+Should this dashboard keep its map?
 Different teams use this dashboard for different things. Rearrange it.
 Review this dashboard. Is it a data puke?
 ```
@@ -14,7 +15,9 @@ Review this dashboard. Is it a data puke?
 
 People come to the same dashboard for different things, so everything they need has to be there. A report can show five metrics out of twenty. If a dashboard does that, somebody else's metric has gone missing.
 
-So the skill starts by listing every metric, breakdown and time period the page has to hold, and checks the finished page against that list. In between it is mostly arrangement: group by subject, show similar metrics the same way, keep things in the same place, and don't hide numbers behind dropdowns when they can be shown together. Every number has something to be read against, and the unusual ones stand out. Rows of numbers get conditional formatting from `karthik-table-style`.
+So the skill starts by listing every metric, breakdown and time period the page has to hold, and checks the finished page against that list. In between it is mostly arrangement: group by subject, show similar metrics the same way, keep things in the same place, and don't hide numbers behind dropdowns when they can be shown together. Every number has something to be read against, and the unusual ones stand out. Rows of numbers get conditional formatting: bars for amounts, shades for rates and changes, and one meaning for each colour across the page.
+
+Places go in a table unless location itself matters. The test is to imagine the values shuffled among the places. If the map would be no less useful, it wasn't showing anything geographical.
 
 A public dashboard gets a few more things: the full data as a clean file, a way to look up your own city or topic, and a link for every view.
 

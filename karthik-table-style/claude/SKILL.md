@@ -157,7 +157,7 @@ the whole value block, depending on the reading task), reverse it for
 lower-is-better columns, and keep every number legible on its fill - pick dark or
 light ink per cell by contrast. Leave room in the column for any inline bar or
 sparkline, and right-align numbers. Use `recommend_precision` for display strings.
-For shading, use an ordered sequential or diverging scale (`dataviz-color` covers
+For shading, use a continuous ordered sequential or diverging scale, not arbitrary bands (`dataviz-color` covers
 how to pick one); take brand pole colours if there is a brand, and never run the
 categorical colour picker on shades. Comparable numeric columns left untreated
 need a reason - usually that the task is single-value lookup.

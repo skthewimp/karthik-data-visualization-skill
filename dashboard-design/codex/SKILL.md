@@ -38,10 +38,45 @@ A number behind a dropdown, tab or hover is missing for whoever doesn't click. S
 
 - Give each number something to be read against: a target, an earlier period, its usual range.
 - Make the unusual stand out from everything else on the page, and don't draw attention to ordinary movement. With this many metrics, a line at the top naming the unusual ones helps. It adds to the full set and doesn't replace it.
-- Rows of numbers are a table, so format them with `karthik-table-style`, including its conditional formatting. Bars or shades let the reader see the highs, lows and patterns without reading every cell. Decide what each cell is compared with, and keep totals off the scale used for their parts.
+- Rows of numbers are a table, so format them with `karthik-table-style`, and format them conditionally by default. The next section says how.
 - Show how recent the data is, and make late or missing data obvious.
 - A breakdown shows where a number moved. It doesn't show why. Give a reason only when someone has looked into it.
 - A dashboard reports. Don't generate advice or an estimate of impact to fill a space.
+
+## Format the numbers so that patterns show
+
+Bars and shades let a reader see the highs, lows and patterns without reading every cell.
+
+- Use bars for amounts and shades for rates and changes. Where bars won't fit, or a few large values would flatten them, shade the amounts too.
+- Decide what each cell is compared with: zero for a change; a target, or the average of its own group, for a rate. Keep totals off the scale used for their parts.
+- One colour means better and another means worse, everywhere on the page. Reverse the scale where lower is better. Where neither direction is good, as with traffic, use a neutral colour.
+- Use continuous scales, not bands with arbitrary cut-offs. Leave missing values blank, so that they don't look like low ones.
+- Shading shows the general pattern. Mark the few things that need attention in another way as well, such as a coloured name, or they get lost in it.
+- Don't add shades to a number that already has its range or target drawn beside it.
+- Say in a note what the colours mean and what they are measured against.
+
+## Use a map only when location matters
+
+Places are usually just categories. A table or a bar chart makes them easier to find and rank, shows several metrics together, and gives a small place as much room as a big one. That is the default, even when the data comes by state or city.
+
+Keep a map when:
+
+- neighbouring places behave alike, or a pattern crosses borders: a cluster, a spread, coast against inland;
+- the reader acts on location: where the outage, the flood or the delivery van is, what is close to it, how to get there;
+- the exact spot matters and a name wouldn't tell the reader where it is.
+
+To test it, imagine the values shuffled among the places. If the map would be no less useful, it isn't showing anything geographical, so use a table. Someone asking for a map, or the page having one already, is a reason to run this test and not an answer to it.
+
+| The reader wants to | Use |
+|---|---|
+| Find a place, rank places, or compare them on several metrics | A table with conditional formatting |
+| Compare places on one metric | Sorted bars |
+| See how places have changed | A small line for each place, or a slope chart |
+| See whether two measures go together | A scatter plot, not two maps |
+| See where something is concentrated or spreading | A map, with a table beside it for the values |
+
+- When the map goes, the places stay. List all of them, grouped by region if that helps people find theirs. If there are too many, show the biggest, add up the rest, and offer a search.
+- When the map stays, remember that large empty areas dominate it. Shade rates and not counts, and if population matters more than land, use equal tiles or circles sized by population. Show "no data" differently from "low".
 
 ## If it is for the public
 
