@@ -18,7 +18,7 @@ People come to the same dashboard for different things, so everything they need 
 
 So the skill starts by listing every metric, breakdown and time period the page has to hold, and checks the finished page against that list. In between it is mostly arrangement: group by subject, show similar metrics the same way, keep things in the same place, and don't hide numbers behind dropdowns when they can be shown together. Every number has something to be read against, and the unusual ones stand out. Rows of numbers get conditional formatting: bars for amounts, shades for rates and changes, and one meaning for each colour across the page.
 
-One thing leads the page, large, in a form that suits the subject. The full set follows at a clearly smaller size. The lead stays the same from day to day, and only its headline changes. If there is a brand or style guide, its colours and fonts win over the skill's defaults.
+One thing leads the page, large, in a form that suits the subject. The full set follows at a clearly smaller size. Longer pages can have a smaller lead in each section. The lead stays the same from day to day, and only its headline changes. If there is a brand or style guide, its colours and fonts win over the skill's defaults.
 
 Places go in a table unless location itself matters. The test is to imagine the values shuffled among the places. If the map would be no less useful, it wasn't showing anything geographical.
 

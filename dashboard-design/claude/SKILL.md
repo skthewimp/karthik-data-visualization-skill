@@ -45,9 +45,28 @@ If the readers share no single metric, lead with an overview of the whole. If th
 
 Don't give the lead to whatever is unusual today. The lead is the same chart in the same place every day. What changes is its headline, which says what the data shows now ("Orders are 12% behind last week", not "Orders overview"). Build that sentence from the data at each refresh, and check that it still reads properly when the number falls, is zero or is missing.
 
+## Make it lead, and give sections their own leads
+
+To make the lead stand out:
+
+- Put it at the top, across the full width or most of it. If the page has a side column, the lead goes in the wide one.
+- Write its headline and number together, so that they read as one sentence. Put two to four supporting numbers beside the chart, and nothing else.
+- Give it the strongest colour on the page. Keep the same kind of thing below it in quieter tints, apart from the marks for what is unusual.
+- Draw it in more detail than the rest: a labelled axis, names on the lines or areas, and one or two notes on turning points. The small charts below can do without these.
+- Surround it with space instead of a box. If the page needs a boundary, use a light background behind the lead alone.
+
+On a long page, or one with several kinds of reader, each section can have a lead too:
+
+- Rank the sections by how many readers need them and how often. That sets their order and how much room they get. Equal panels in a grid say that everything matters equally, so use them only when it does.
+- Within a section, make one row, number or chart larger: usually the section's total, or the measure its readers check first. Its parts follow at the normal size.
+- A section's lead is always smaller than the page's lead, and section leads match each other in size and position.
+- Not every section needs one. A list of similar things, such as all the states, is better as an even table. If everything has a lead, nothing stands out.
+- Give a section a heading that says what is in it, in the readers' words. Put anything unusual in that section beside the heading.
+- When different teams share the page, the lead is what they have in common, and each team's section leads with that team's own main number.
+
 ## Make the sizes clearly different
 
-- Use three or four levels: the lead, a few supporting numbers, the full set, and the notes. Things on the same level get the same size.
+- Use three or four levels: the lead, the supporting numbers and section leads, the full set, and the notes. Things on the same level get the same size.
 - Make each step obvious. As a start, give the lead a quarter to a third of the page, set its number at three times the supporting ones or more, and set those at about twice the size of the full set. Near-equal sizes look like a mistake.
 - Size follows how many readers need something, not how big its value is or how good the news is.
 - Don't print the same number twice near the top. If the headline has it, make it large there.

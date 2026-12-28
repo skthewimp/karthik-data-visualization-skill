@@ -8,7 +8,8 @@
   metrics, so all of them stay, grouped so that each user finds theirs.
 - A dashboard reports what is happening, with little behind clicks and the unusual made to
   stand out. Rows of numbers get conditional formatting by default.
-- Says how to choose what leads the page and how far apart the sizes should be. Colours and fonts defer
+- Says how to choose what leads the page, how to make it lead, when a section gets its own smaller lead,
+  and how far apart the sizes should be. Colours and fonts defer
   to a brand or style guide when there is one.
 - Says when to keep a map and when places belong in a table or chart. `dataviz-selector` has the same
   test in short, and `karthik-table-style` now asks for continuous shading, not bands.

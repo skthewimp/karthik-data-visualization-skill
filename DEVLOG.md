@@ -7,6 +7,8 @@
 - Tried on one redrawn dashboard first: a large chart on top, all the rows kept below. The first version
   printed the lead number in the headline and again beside the chart, hence the rule against repeating it.
 - The lead is fixed and its headline changes, because regular readers need things to stay where they are.
+- "we need things like how to hero certain sections": added how to make the lead stand out, and leads
+  within sections. The section rules are reasoned from the page-level ones and not yet tried on a page.
 - The size ratios are starting points from that one page, not tested on others. The brand rules haven't been
   tried on a real style guide.
 
