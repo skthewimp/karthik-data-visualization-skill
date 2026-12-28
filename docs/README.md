@@ -19,7 +19,7 @@ Human-facing documentation for the public data visualization skills. Start here 
 - [`skills/chart-explainer.md`](skills/chart-explainer.md) - how to write the two-line note that accompanies a chart or table
 - [`skills/exploratory-notebook.md`](skills/exploratory-notebook.md) - how to explore a dataset by following questions
 - [`skills/data-story.md`](skills/data-story.md) - how to analyse data for a published story
-- [`skills/model-diagnosis.md`](skills/model-diagnosis.md) - how to choose between models, or improve one, by looking at their errors
+- [`skills/machine-learning.md`](skills/machine-learning.md) - how to build, improve or choose a model by reading the cases it gets wrong
 - [`skills/karthik-r-analysis-style.md`](skills/karthik-r-analysis-style.md) - how to write an exploratory R scratchpad or notebook
 - [`skills/karthik-r-code-style.md`](skills/karthik-r-code-style.md) - how R code is laid out: pipes, brackets, assignment, indentation
 - [`skills/dataviz-color.md`](skills/dataviz-color.md) - how to choose and assign colours for one chart

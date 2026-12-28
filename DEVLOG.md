@@ -1,5 +1,29 @@
 # Devlog
 
+## 2026-12-28 - machine-learning, replacing model-diagnosis
+
+- "LLMs... look at aggregate statistics and just keep saying, hey, I improved the model". Asked for a skill
+  built on opening the wrong cases, a "massive" improvement on the existing one, and a way to test it. Named
+  "pile stirring or something" at first, then "maybe you should just call it machine learning".
+- Read his posts, newsletters, tweets and LinkedIn posts on this first. Case reading, cost of errors, fields
+  that need cleaning in context and the exception for high-dimensional data all come from there.
+- Rewritten, not added to: 1,592 words to about 1,240. Case reading now comes before any group-by, yes/no
+  models no longer skip it (the old text said a single row told you little there), notes go in a file, and
+  wrong records and wrong outcomes have their own remedies.
+- Eight test problems built (`machine-learning/evals`). Each cell is one or two runs, so treat all of this as rough.
+  - Loading: on Haiku the old skill loaded in 1 of 4 finished runs when asked for a better model, the new
+    one in 7 of 8. This is the clearest gain.
+  - Sonnet found nearly every planted cause with no skill, the old one or the new one. No difference to show.
+  - Haiku, on three problems with all versions finished (12 causes, half marks for partly): none 5.5, old 7,
+    new 7.5. Old and new are level.
+  - Asked to choose between two credit models, Haiku with the first draft read no cases. Reworded so that
+    reading comes first there too. It then read cases and found the guarantors, but still picked the model that
+    misses more of the money. The final wording did no better than the first draft on late orders.
+- Not finished: invoices and taxi fares were kept back as unseen problems with the final wording. Sonnet found all
+  four invoice causes. The other five runs hit the 7-minute limit, so there is no unseen comparison.
+- Open fault: Haiku missed that addresses without a house number are late, in both versions of the wording.
+  Not patched.
+
 ## 2026-12-28 - dashboard-design, what leads the page
 
 - "how do we make sure it's not too boring?", then "things like what to hero, relative sizes, etc. needs to

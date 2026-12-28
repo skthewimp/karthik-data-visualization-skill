@@ -16,11 +16,15 @@
 - Public dashboards also offer the full data file, lookup of one's own case, and a link for every view.
 - `dataviz-orchestrator` hands dashboard planning to it.
 
-### New skill: model-diagnosis
+### New skill: machine-learning (was model-diagnosis)
 
-- "Which model is better?" and "how do I improve this model?" now start from the errors
-  themselves: read individual cases the model got wrong, generalise to kinds of case, find out why,
-  and make the change that follows from the reason. Average scores come last.
+- "Improve this model", "the AUC isn't good enough" and "which model is better?" now start from the
+  individual cases the model got wrong: read dozens whole, with what surrounds them, note why each was
+  missed, generalise to kinds of case, and fix the cause. No tuning or algorithm shopping before that. Scores
+  come last.
+- Rewritten and renamed. It now loads when someone asks for a better score, covers yes/no models properly,
+  leaves a `case-notes.md` you can check, and says what to do when the record or the outcome is what's wrong.
+- Eight test problems in `machine-learning/evals`, with scripts to run and score them.
 - `dataviz-orchestrator`, `exploratory-notebook`, `karthik-analysis-planner` and
   `karthik-r-analysis-style` hand model questions to it.
 
