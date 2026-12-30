@@ -28,6 +28,8 @@ Someone or something produced every record. Who gets into the data and who never
 
 Rows are often not separate pieces of evidence. The same customer, day or shop repeated many times is less information than it looks. And a blank, a zero and "didn't happen" are different things.
 
+Count the rows you could have used and the rows you did, and account for the gap. A rougher measure of the outcome on many more rows can teach more than a perfect one on a few, as long as the roughness doesn't lean one way.
+
 ## Building the model
 
 A variable should stand for something, and you should be able to say why it would tell you about the outcome. It needn't cause it: a good signal is enough to predict with, but not to say what would happen if you changed it. Ask what someone who knows the business would look at, then construct that: a rate and not a count when exposure differs, a change when the level is history, a gap from what is usual for that shop, a mismatch between two fields.
@@ -36,15 +38,19 @@ Think about how variables act together. Do they add up, multiply, or matter only
 
 Your first model should be one you can defend: say how each input ought to relate to the outcome before you fit it, and let the simplest form that says this win. Where some groups have little data, let them borrow from the rest. A flexible algorithm can find shapes you didn't think of, but it can't tell you that a variable is badly defined.
 
+You should be able to explain the whole model in a few plain sentences, without a list of exceptions. If you can't, simplify it before you improve it.
+
 ## Read the cases
 
 A case shows you what you hadn't thought to look for. So look at individual cases before you theorise and whenever you're stuck.
+
+Start with the cases that matter most, usually the biggest or costliest, among those the model was trained on. If it is far out on cases it has already seen, find out why before you tune it or test it on new ones. Getting them right proves little, since it may have memorised them.
 
 Open what the model gets wrong, in both directions, and read each case whole: every field, the text, the log, the rows around it, a similar case that went right. Would someone who works there find the record believable? Is the model wrong, or the recorded outcome? Look at some it gets right too, since it can be right for a bad reason. Read enough that reasons start to repeat, and keep track of which cases led you to which idea, so that someone else can check.
 
 Then generalise. What kind of case is this? How common is it across all the data, and is the model wrong on most of them?
 
-The remedy follows from the reason. The model may lack a variable or have the wrong shape. The record or the outcome may be wrong. It may be a different population that needs its own model. Or nobody could have known. "Noise" is a conclusion you reach after looking.
+The remedy follows from the reason. The model may lack a variable or have the wrong shape. The record or the outcome may be wrong. A group whose outcome means something different may need its own model, but being badly predicted isn't reason enough. Or nobody could have known. "Noise" is a conclusion you reach after looking.
 
 ## Is that really the reason?
 
@@ -58,13 +64,17 @@ Coefficients, importances and contributions describe the model and not the world
 
 ## Changing it
 
-Change one thing at a time, for a reason, leave the rest as it was, and say which cases it ought to affect.
+Change one idea at a time, for a reason, and say which cases it ought to affect. Then refit the whole model. Don't freeze what is there and bolt on a second model for its mistakes, a multiplier or a special rule for one kind of case. Fix the variable, the shape or the data inside the model. (Boosting is a single fit, so it's fine.)
 
-Then compare old and new on the same cases. Which got better, which got worse, and are they the ones you expected? Regressions deserve as much reading as improvements: they show what the old model had right. A small overall gain can hide a swap of cheap mistakes for expensive ones. If the score rose and the cases you were fixing are still wrong, something else moved it. Your reason may be wrong, or only part of the story, or the change may not have done what you meant.
+A complaint about a few cases is evidence about the whole model. If one fix leads to another, stop fixing. Put the complaints side by side, ask what they have in common, and go back to what you are estimating and which rows you are learning from.
+
+Then compare old and new on the same cases. Which got better, which got worse, and are they the ones you expected? Regressions deserve as much reading as improvements: they show what the old model had right. A small overall gain can hide a swap of cheap mistakes for expensive ones. If the score rose and the cases you were fixing are still wrong, something else moved it, and your reason may be wrong or only part of the story.
 
 Tuning is fine for a model you already understand.
 
 ## Choosing and trusting
+
+Refit with another random seed, another sample wherever you sampled, and without a few influential rows. If an answer that matters moves a lot, find out why. When the model is used on new cases, check that its inputs are measured the same way, and at the same stage, as the ones it learned from.
 
 Two models with the same score can be wrong about different things. Read where they disagree. Then go by what the mistakes cost: which direction hurts more, which cases carry the money, whether a rare huge miss is worse than many small ones.
 

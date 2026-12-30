@@ -1,5 +1,15 @@
 # Devlog
 
+## 2026-12-30 - machine-learning, no stacked corrections
+
+- Used on a real forecasting job over several sessions. "Change one thing at a time, leave the rest as it was" was
+  read as "freeze the model and add a correction", so each complaint got its own layer and the big cases stayed
+  badly wrong. That line was the fault, so it is replaced. Reading individual cases is what found the problem, and stays.
+- Seven edits came back from that job. All are in, some reworded so that they hold elsewhere: boosting is exempt from the
+  ban on fitting to mistakes, a rougher outcome helps only if its errors don't lean one way, and getting large cases right in
+  sample proves little. Dropped the counts ("second correction", "five sentences").
+- Not run on the test problems, and not yet tried on an unlike case.
+
 ## 2026-12-28 - machine-learning, constructing models
 
 - Feedback from using it on another modelling job: "strong on diagnosing errors but weak on constructing models".

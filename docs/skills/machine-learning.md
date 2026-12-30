@@ -24,7 +24,8 @@ It teaches judgement and doesn't lay down steps. The parts are:
 - Reading individual cases whole, and generalising from them
 - Testing an explanation against counterexamples and rival explanations
 - Rebuilding a particular answer, and finding the assumptions it hangs on
-- Changing one thing at a time, and reading what got worse as well as what got better
+- Changing one idea at a time and refitting the whole model, with no corrections stacked on top, and reading what got worse as well as what got better
+- Checking that answers survive another seed or sample, and that live inputs match the ones it learned from
 - Choosing by what the mistakes cost, and saying how far the findings travel
 
 ## Where it came from

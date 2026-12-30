@@ -22,6 +22,9 @@
   variables are constructed and combined, and why the model gives a particular answer.
 - Reads individual cases to get ideas and to test them, in place of tuning and score-chasing. Changes are
   made one at a time, and what got worse is read as closely as what got better.
+- Each change means refitting the whole model. Corrections stacked on a frozen model are ruled out, and a run
+  of complaints is a reason to go back to the question. Also asks for a count of usable rows against rows used,
+  a look at the most important cases in sample, and a check that answers are stable.
 - Descriptive and predictive models are treated as different jobs. No fixed steps, sample sizes, output files or
   stopping rules.
 - Eight test problems in `machine-learning/evals`, with scripts to run and score them.
