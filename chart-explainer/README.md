@@ -16,7 +16,7 @@ This is not on-chart text and not chart critique. It fires in two situations: an
 - Applies the same contract to tables, naming the cell that carries the point.
 - In batch mode over an exploratory notebook, writes one note per exhibit and refuses to smooth the dead ends into a narrative.
 - When the task is to *build* an exploratory notebook, puts the two-line note in markdown under every plot chunk, written from the chunk's computed output rather than from the code about to run.
-- Ships a worked-example bank drawn from Karthik's Mint columns and analysis notebooks, since generic caption prose is the failure mode and examples are the correction.
+- Ships a worked-example bank drawn from Karthik's Mint columns, plus made-up or altered notebook notes, since generic caption prose is the failure mode and examples are the correction.
 
 ## Files
 

@@ -11,7 +11,7 @@ Build a notebook to explore this dataset.
 ```
 
 ```text
-Make me a scratchpad for the ticketing data.
+Make me a scratchpad for the store sales data.
 ```
 
 ```text

@@ -25,7 +25,7 @@ Use the shortest explanation that makes the exhibit understandable in its delive
 | Payoff | Use when | Example |
 |---|---|---|
 | Contrast | the data kills an expectation someone holds | "Kohli said India bats slower in the middle overs; the data says India outscores everyone there." |
-| Consequence | it points at a decision | "If the median first-fortnight order is above Rs 500, the store is very likely to stick." |
+| Consequence | it points at a decision | "Members who come at least twice in their first week are far more likely to renew." |
 | Caveat | the reader will over-read it otherwise | "March is an aberration - financial year-end." |
 
 Two payoffs is one too many. Choose.
@@ -74,7 +74,7 @@ Pass   Average ticket size on credit cards fell to Rs 2,700 in November, from ov
 If the chart shows nothing, the note says so - a legitimate, frequently correct output.
 
 ```text
-No real correlation between rejects and routes.
+No real correlation between delivery time and order size.
 Checked whether rejection rate clusters by delivery route - it does not.
 ```
 

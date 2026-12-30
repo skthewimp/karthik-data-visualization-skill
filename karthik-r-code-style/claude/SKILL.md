@@ -16,10 +16,10 @@ LLM-generated R packs everything onto long horizontal lines. Karthik's R breaks 
 Every `%>%` or `|>` ends its line. The source object sits at the pipeline's base indent; each following verb goes on a new line, indented one step (2 spaces) under it.
 
 ```r
-movie_shows %>%
-  arrange(show_id, desc(start_at)) %>%
-  distinct(show_id, .keep_all = TRUE) %>%
-  mutate(show_date = as_date(start_at))
+shop_orders %>%
+  arrange(order_id, desc(updated_at)) %>%
+  distinct(order_id, .keep_all = TRUE) %>%
+  mutate(order_date = as_date(updated_at))
 ```
 
 Never chain two verbs on one line (`x %>% filter(...) %>% select(...)` on a single line is wrong for anything beyond a throwaway one-liner).
@@ -29,23 +29,23 @@ Never chain two verbs on one line (`x %>% filter(...) %>% select(...)` on a sing
 A pipeline that builds a named object ends with right assignment, so the chain can be selected and run top-down. Always put `->` at the end of the expression and the target object on the next line, indented 2 spaces from the pipeline's base indent. Never put the target on the same line as `->`, even for a short expression.
 
 ```r
-shows %>%
+orders %>%
   summarise(
-    first_show_date = min(show_date),
-    .by = movie_id
+    first_order_date = min(order_date),
+    .by = customer_id
   ) ->
-  movie_show_dates
+  customer_order_dates
 
-movie_show_dates %>%
-  left_join(selected_releases, by = "movie_id", relationship = "one-to-one") ->
-  movie_releases
+customer_order_dates %>%
+  left_join(selected_customers, by = "customer_id", relationship = "one-to-one") ->
+  customer_history
 ```
 
 Reserve `<-` for short, single-line assignments that are not pipelines (`outdir <- "report_assets"`, `emph <- "#C6462F"`). Reading a file into a name also uses right assignment with the target on the next line:
 
 ```r
 read_parquet(path) ->
-  movie_shows
+  shop_orders
 ```
 
 ### 3. Expand multi-argument calls
@@ -53,13 +53,13 @@ read_parquet(path) ->
 When a call carries several arguments, or won't sit comfortably on one line, put `(` at the end of the line, one argument (or one logical group) per line indented one step, and the closing `)` on its own line at the call's base indent. The next `%>%` or `->` follows the `)`; after `->`, put the target object on the next line.
 
 ```r
-screens_raw %>%
+products_raw %>%
   summarise(
     rows = n(),
-    seat_values = n_distinct(seats),
-    .by = screen_id
+    price_values = n_distinct(price),
+    .by = product_id
   ) ->
-  screen_capacity
+  product_prices
 ```
 
 For per-operation grouping (the default in `karthik-r-analysis-style`), put `.by = key` or `.by = c(key1, key2)` last, on its own argument line inside `mutate()`, `summarise()`, or another supporting verb. Avoid a surrounding `group_by()` / `ungroup()` pair for a single grouped operation.
@@ -87,7 +87,7 @@ One step is two spaces. A bracket opened inside an already-indented line adds an
 
 ### 6. Spacing
 
-Space after every comma. Spaces around `=` in named arguments and around operators (`year >= 2008`, `by = "movie_id"`). This is the modern-notebook convention; ignore the cramped no-space style of the pre-2016 base-R files on disk.
+Space after every comma. Spaces around `=` in named arguments and around operators (`year >= 2008`, `by = "customer_id"`). This is the modern-notebook convention; ignore the cramped no-space style of the pre-2016 base-R files on disk.
 
 ## What this is not
 

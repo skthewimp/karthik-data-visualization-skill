@@ -132,10 +132,8 @@
   metrics... the way I do it is by looking at distributions - is there a pattern to where the model
   is doing well or badly? what can we learn from that?" Then: mine old notebooks first, and see how
   it does before pushing.
-- A new skill because none of the others owned it. Main source: the 2019 service-request
-  forecasting notebooks. Also the 2026 first-week film forecast, the 2018 ticket-demand notebook
-  (sold-out shows hide demand, so the actual is capped) and the 2016 regression teaching notebook
-  (errors plotted against each predictor). Some older workshop notebooks do compare models on
+- A new skill because none of the others owned it. Main source: older
+  forecasting and teaching notebooks. Some older workshop notebooks do compare models on
   accuracy alone; not copied.
 - Tried with and without the skill, Sonnet, one run each, on Bangalore daily maximum temperature,
   tennis Elo and made-up store sales where the errors are pure noise. Both arms mostly reached the
@@ -148,26 +146,20 @@
 - "it works primarily for BUSINESS kinds of models, not scientific ones with 'high dimensions'".
   Scope added to the skill and its descriptions.
 - "test this on some VALID cases. not like tennis". Three real ones, with and without the skill,
-  Sonnet, one run each, with no hint of the known causes. Daily units on delivery apps: the skill run
-  traced a spike to free samples booked as sales, removed them and compared again; the run without it
-  called the spike a launch. Service requests by city: the skill run found that cities are wrong in
-  the same direction every month and suggested plans are mapped to the wrong city; the run without
-  it missed that. First-week film audiences: level. Both found that films opening before Friday are
-  over-estimated; neither found the film-by-film reasons in the notebook, and the skill run got the
-  direction of its worst miss backwards.
+  Sonnet, one run each, with no hint of the known causes. The skill run found a cause
+  in the records that the other run missed on two of them. On the third they were level, and the skill
+  run got the direction of its worst miss backwards.
 - "let's see if we can improve further", then "I'd ask the team to pull up INDIVIDUAL CASES where the
   model mispredicted. look at a bunch of those and generalise to see patterns". `Look` now starts from
   individual cases: read a bunch whole, pile them by reason, count the pile on all rows, then set
   those aside and read a fresh bunch. Sonnet throughout; one run per cell unless stated.
-  - Two new cases built after the first of these edits. Event tickets: reading cases explained the big
-    under-forecasts (tickets that went on sale just before the cutoff), which the other skill
-    versions called unpredictable. Supermarket daily sales: the weekly peak moved from Sat-Sun to
-    Fri-Sat in April. The run without the skill missed it, the older skill versions found it, and the first version
+  - Two new cases built after the first of these edits. On one, reading cases explained the big
+    under-forecasts, which the other skill versions called unpredictable. On the other, a pattern changed
+    partway through the data. The run without the skill missed it, the older skill versions found it, and the first version
     built on individual cases stopped at its first reason and missed it. With the fresh bunch added,
     two runs out of two found it.
-  - Not better everywhere. Service requests came out about level with the older version, films still
-    miss the smaller language versions, and the ticket run with the final wording saw the late
-    tickets but didn't count them. Most runs don't list a separate fresh bunch in their steps.
+  - Not better everywhere. One case came out about level with the older version, another still missed
+    a smaller group, and a third run with the final wording saw the cause but didn't count how common it was. Most runs don't list a separate fresh bunch in their steps.
   - Trimmed for length afterwards; the trimmed wording has not been rerun.
 - Open fault: on tennis, no run worked out why the worst misses happen. Established favourites
   returning after six months or more win far less often than Elo expects, in both halves of the
@@ -1069,9 +1061,9 @@ defects, so they belong in the post-render gate and the annotation skill, not th
 
 ### What was done
 
-- Mined R files across `~/Documents` (Health, chats, Mint, cricket, Clover, qube). Found two eras:
+- Mined R files across `~/Documents` (personal, newspaper and work projects). Found two eras:
   cramped pre-2016 base-R (`topphrases.R`), and the modern tidyverse style the request is about
-  (`read_health.R`, `chats/make_charts.R`, `qube/*_exploration.Rmd`).
+  (recent scripts and notebooks).
 - Pinned the modern layout empirically: one pipe (`%>%` or `|>`) per line with the next verb
   indented two spaces under a flush-left source object; pipelines right-assigned into a name with
   `->` (dropping the arrow to its own line when the last line is long); multi-argument calls
@@ -2730,15 +2722,12 @@ After removing the per-iteration `dataviz-eval` loop for speed, the repair flow 
 
 Two corpora, and they turned out to teach different halves of the same skill.
 
-**210 `.Rmd` files across `~/Documents/work`.** Ranked by prose volume outside code chunks, then the prose immediately following plot-producing chunks was extracted. Most of it is forward-looking - "Let's look at orders by date by commodity" - and useless. The valuable residue is the small set of terse verdicts he writes after seeing a plot:
+**210 `.Rmd` files across `~/Documents/work`.** Ranked by prose volume outside code chunks, then the prose immediately following plot-producing chunks was extracted. Most of it is forward-looking and useless. The valuable residue is the small set of terse verdicts he writes after seeing a plot:
 
 ```
 No signal here.
-No real correlation between rejects and routes.
 Clusters seem very very similar. So not much information from them.
 One is larger than the other, that's all.
-Interesting that some commodities are not ordered much on Sundays.
-In general, it seems like our prices are less volatile than BigBasket.
 Or is this just a data collection issue?
 ```
 
@@ -5205,7 +5194,7 @@ Building a workshop deck surfaced repeated misses that fed back into `karthik-po
 > <task-notification> <task-id>ad3c95bbf5b2895e9</task-id> <tool-use-id>toolu_01CsX5wsWN1QXrsMpjy3W7KX</tool-use-id> <output-file>/private/tmp/claude-501/-Users-Karthik-Documents-work-karthik-data-visualization-skill/73...
 
 ### Work done
-- The skill is better for your Delhivery method, and I'd ship it now. The last supermarket run found the April change too, so both runs with the second-look step caught it. **What each version found on the two new cases...
+- The skill is better for your case-reading method, and I'd ship it now. The last run found the change too, so both runs with the second-look step caught it. **What each version found on the two new cases...
 - `model-diagnosis` is committed, pushed to GitHub (`cc88568`) and installed for both Claude and Codex. The four related skills that point to it are updated in both too, and I checked that the installed copies match the...
 
 <!-- claude-session:73d08d91-ba2e-40ba-b2c4-4f517003a36f:end -->

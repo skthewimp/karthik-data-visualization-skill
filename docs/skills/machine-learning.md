@@ -30,7 +30,7 @@ It teaches judgement and doesn't lay down steps. The parts are:
 
 ## Where it came from
 
-Karthik has been complaining about ["stirring the pile"](https://xkcd.com/1838/) since 2017. The method is the one he used with his data science team, where the review of a model meant opening up a couple of hundred wrong classifications and reading them. He wrote about it in [Observing the data](https://artofdatascience.substack.com/p/observing-the-data) (2024) and in "Anecdotes and data" (2026). The parts on checking a pattern and on competing models began in his service-request forecasting notebooks from 2019.
+Karthik has been complaining about ["stirring the pile"](https://xkcd.com/1838/) since 2017. The method is the one he used with his data science team, where the review of a model meant opening up a couple of hundred wrong classifications and reading them. He wrote about it in [Observing the data](https://artofdatascience.substack.com/p/observing-the-data) (2024) and in "Anecdotes and data" (2026). The parts on checking a pattern and on competing models began in his older forecasting notebooks.
 
 This skill replaces `model-diagnosis`. That one covered much of the same ground, but smaller models often did not load it when asked for a better AUC.
 

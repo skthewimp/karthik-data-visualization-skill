@@ -1,6 +1,6 @@
 # Chart Explainer - worked examples
 
-Real notes from Karthik's Mint columns and analysis notebooks, paired with the generic version each one would have become. Read this before writing the first note of a run.
+Real notes from Karthik's Mint columns, most paired with the generic version each would have become. The notebook notes are made up or altered. Read this before writing the first note of a run.
 
 The point of this file is calibration, not templates. Do not lift the sentence shapes. Notice what the good ones are doing: they say a thing, with a number, and then land one punch.
 
@@ -47,24 +47,24 @@ The chart is only interesting because somebody expected the opposite. Name the e
 
 ## 4. Nothing here
 
-**Karthik, Clover notebook**
-> No real correlation between rejects and routes.
+**Notebook**
+> No real correlation between delivery time and order size.
 
-**Karthik, Clover notebook**
+**Notebook**
 > Clusters seem very very similar. So not much information from them.
 
-**Karthik, Clover notebook**
+**Notebook**
 > One is larger than the other, that's all.
 
-**Karthik, Clover notebook**
+**Notebook**
 > No signal here.
 
 Four charts, four nulls, four notes. None of them were dressed up. In an exploratory notebook this is the majority case, and the note is allowed to be one line when there is only one line to say.
 
 For a colleague or client, add what was tested:
 
-> No real correlation between rejects and routes.
-> Checked whether rejection rate clusters by delivery route - it does not, at any route size.
+> No real correlation between delivery time and order size.
+> Checked whether larger orders take longer to arrive - they do not, on weekdays or weekends.
 
 ---
 
@@ -113,13 +113,13 @@ One caveat, stated flatly, then stop. No paragraph of limitations.
 
 ## 8. The note that points at a decision
 
-**Karthik, Clover notebook**
-> Stores whose median order value in the first two weeks is above Rs 500 are very likely to stick.
-> This is the acquisition filter - the first fortnight tells you most of what the second month will.
+**Notebook**
+> Gym members who come at least twice in their first week are far more likely to renew.
+> That is who to call - the first week tells you most of what the renewal date will.
 
-**Karthik, Clover notebook**
-> 111 stores have ordered at least 30 times, and 41 of them are now lost.
-> Worth finding out when we lost them before spending on more acquisition.
+**Notebook**
+> 80 members came at least 20 times last year, and 25 of them have not renewed.
+> Worth finding out when they stopped before spending on new sign-ups.
 
 ---
 
@@ -127,8 +127,8 @@ One caveat, stated flatly, then stop. No paragraph of limitations.
 
 Some exploratory charts exist to check the data. Say that.
 
-**Karthik, Clover notebook**
-> Until the pandemic this wasn't an issue; after that it shows up constantly.
+**Notebook**
+> Blank check-out times were rare until March; after that they show up constantly.
 > Or is this just a data collection issue? Worth checking before reading anything into it.
 
 Note-to-self register keeps the open question. Do not launder it into a finding for a client.

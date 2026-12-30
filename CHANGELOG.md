@@ -1785,7 +1785,7 @@ The repair rules were already present and good, but they stopped binding when a 
 - `dataviz-precision`, `dataviz-brief`, `dataviz-color`, `dataviz-selector`: pipeline and field-name references reframed to precondition language.
 - `karthik-data-visualization`: `## Optional audited repair contract` → `## Optional: audited repair plan`; dropped the deprecated "design contract" concept and the `dataviz-fix` path naming, kept the checklist.
 - `dataviz-eval`: dropped the dead "design contract" evaluation input.
-- `karthik-r-analysis-style`: removed a block of hardcoded machine-local exemplar paths (`Clover/…`, `elections/…/karnataka analysis 2023.Rmd`, etc.) that only resolved on the maintainer's machine.
+- `karthik-r-analysis-style`: removed a block of hardcoded machine-local exemplar paths that only resolved on the maintainer's machine.
 - Prose only; no code, schema, or test changes. `./sync.sh --no-pull --validate-only` green across all 18 skills. `dataviz-fix` and `dataviz-orchestrator` are unchanged - they own the pipeline and correctly name it.
 
 ### Structured-text handoffs: run the staged pipelines on cheaper / open-weight models

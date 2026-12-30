@@ -42,7 +42,7 @@ Build a notebook to explore this dataset.
 
 **Computed numbers.** When the data is available, every number in the note is computed from it. Reading a value off the picture and writing it down as fact is the fastest way to put a wrong number in a client email.
 
-**Nulls stay null.** Exploratory notebooks are mostly dead ends. The skill is explicitly permitted - and required - to write "no real correlation between rejects and routes" and stop. It will not upgrade a weak relationship to a moderate one, and it will not hunt a flat chart for something quotable. In batch mode it refuses to reorder or summarise the exhibits into a narrative arc, because that is exactly how a notebook of dead ends becomes a deck of findings.
+**Nulls stay null.** Exploratory notebooks are mostly dead ends. The skill is explicitly permitted - and required - to write "no real correlation between delivery time and order size" and stop. It will not upgrade a weak relationship to a moderate one, and it will not hunt a flat chart for something quotable. In batch mode it refuses to reorder or summarise the exhibits into a narrative arc, because that is exactly how a notebook of dead ends becomes a deck of findings.
 
 **Two lines.** Not three. The constraint is the point - it forces a choice about what the exhibit is for.
 
@@ -62,7 +62,7 @@ The skill works from a rendered chart plus the underlying data (preferred - it r
 
 ## Calibration
 
-`examples.md` ships inside each surface directory and is loaded at runtime. It holds real notes from Karthik's Mint columns and Clover/Onsite analysis notebooks, each paired with the generic caption it would otherwise have been. Generic AI chart prose is the dominant failure mode here, and worked examples are the only correction that reliably holds.
+`examples.md` ships inside each surface directory and is loaded at runtime. It holds real notes from Karthik's Mint columns and made-up or altered notebook notes, many paired with the generic caption it would otherwise have been. Generic AI chart prose is the dominant failure mode here, and worked examples are the only correction that reliably holds.
 
 ## Boundaries
 

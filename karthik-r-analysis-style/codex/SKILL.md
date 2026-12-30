@@ -34,7 +34,7 @@ A good notebook can be a little ugly if it shows the analyst's path. A bad noteb
 
 ## What the 2018+ notebooks show
 
-A 20-notebook audit (Mint, Shopify, Retail, Oliveboard, Ticketing, Onsite, elections, weather, payments, JEE, BabbageInsight, qcom/Cosmix, cricket) fixes the priors:
+A 20-notebook audit, across newspaper, business and personal work, fixes the priors:
 
 - Start from a live context: article, client problem, stakeholder need, product idea, or personal curiosity. A concrete objective is fine; a generic EDA preamble is not.
 - The unit of analysis is usually implicit in the first few chunks - make it visible in new work (order, item, store-day, candidate-seat, ball, innings, match, user-test, hour-day, app-city-SKU).
