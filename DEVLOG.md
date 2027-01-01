@@ -5212,3 +5212,17 @@ Building a workshop deck surfaced repeated misses that fed back into `karthik-po
 - The skill said what to hero but not how, and it said nothing about sections. I've added a part covering both, pushed it (`19348a8`) and installed it for Claude and Codex. The before/after examples stay out of the repo...
 
 <!-- claude-session:56f70184-d5fa-4834-adec-e256e6d7c4d5:end -->
+
+<!-- claude-session:f12c15f7-9d7e-4302-96d6-7bcf8b642bf5:start -->
+## 2027-01-01 13:06 IST | Claude session `f12c15f7-9d7`
+
+### User prompts
+> [Image #1] one of my pet peeves about thse "spidercharts"is the ordering of axes can change the meaning. can you use the exact samedata and reorder theaxes toproducea new meaning here?
+> look at my podcast repo. i need to make a reel out of this. help mewtih an approximate script
+> slightly struggled and stammered. butrecorded. it'sin downloads. move it to the reels folder, and make appropriate graphs to show. make graphs as per the script here. use alldataviz skills instaled etc. and make the r...
+
+### Work done
+- Watch new cut: `/Users/Karthik/Documents/work/Podcast/reels/video/out/spider-charts.mp4` (113 s, was 99.6 s). Using skills: make-reel, data-story-reel, karthik-data-visualization. **Changed in reel** 1. **Cuts:** voic...
+- Reel and skill changes committed and pushed to Podcast repo (`main`, private). - **Final video:** `/Users/Karthik/Documents/work/Podcast/reels/finished/the-problem-with-spider-charts.mp4` - **Skill commit:** `8c6d185`...
+
+<!-- claude-session:f12c15f7-9d7e-4302-96d6-7bcf8b642bf5:end -->
